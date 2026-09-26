@@ -21,9 +21,7 @@ HEADERS = {
                    "(KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"),
 }
 TARGET = "BDT"
-SOURCE_CURRENCIES = {"USD", "EUR"}
-# Lines drawn on the chart: (send currency, sending-country code).
-# EUR is offered from many countries; change "DE" to the one you send from.
+# Rates to record and chart: (send currency, sending-country code).
 CHART_SERIES = [("USD", "US"), ("EUR", "DE")]
 # ---------------------------------------------------------------------------
 
@@ -44,14 +42,15 @@ def extract(data, now):
     rows = []
     for country in data.get("availableCountries", []):
         src = country.get("currency")
-        if src not in SOURCE_CURRENCIES:
+        code = country.get("isoCountryCode", "?")
+        if (src, code) not in CHART_SERIES:
             continue
         for corridor in country.get("corridors", []):
             if corridor.get("currency") == TARGET and corridor.get("fxRate") is not None:
                 rows.append({
                     "timestamp_utc": now,
                     "send_currency": src,
-                    "send_country": country.get("isoCountryCode", "?"),
+                    "send_country": code,
                     "receive_currency": TARGET,
                     "rate": float(corridor["fxRate"]),
                 })
