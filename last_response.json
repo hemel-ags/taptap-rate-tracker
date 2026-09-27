@@ -176,7 +176,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "563.71"
+          "fxRate": "562.26"
         },
         {
           "isoCountryCode": "CG",
@@ -944,7 +944,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "299.19"
+          "fxRate": "298.42"
         },
         {
           "isoCountryCode": "CG",
@@ -1700,7 +1700,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -2038,7 +2038,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -2252,7 +2252,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -2399,7 +2399,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "1136.619"
+          "fxRate": "1133.70"
         },
         {
           "isoCountryCode": "CG",
@@ -2532,7 +2532,7 @@
           "countryDisplayName": "Georgia",
           "currency": "GEL",
           "currencyScale": 2,
-          "fxRate": "6.885"
+          "fxRate": "6.869"
         },
         {
           "isoCountryCode": "DE",
@@ -2964,7 +2964,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "49.01"
+          "fxRate": "49.15"
         },
         {
           "isoCountryCode": "ZW",
@@ -3155,7 +3155,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -3493,7 +3493,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -3707,7 +3707,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -3847,7 +3847,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "82.728"
+          "fxRate": "82.515"
         },
         {
           "isoCountryCode": "CG",
@@ -3980,7 +3980,7 @@
           "countryDisplayName": "Georgia",
           "currency": "GEL",
           "currencyScale": 2,
-          "fxRate": "0.50"
+          "fxRate": "0.498"
         },
         {
           "isoCountryCode": "DE",
@@ -4158,7 +4158,7 @@
           "countryDisplayName": "Mali",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "109.293"
+          "fxRate": "108.763"
         },
         {
           "isoCountryCode": "MR",
@@ -4319,7 +4319,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "6.39"
+          "fxRate": "6.40"
         },
         {
           "isoCountryCode": "TG",
@@ -4612,7 +4612,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "301.513"
+          "fxRate": "300.739"
         },
         {
           "isoCountryCode": "CG",
@@ -5364,7 +5364,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -5702,7 +5702,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -5911,7 +5911,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -6107,7 +6107,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -6445,7 +6445,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -6654,7 +6654,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -6811,7 +6811,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "19.89"
+          "fxRate": "19.84"
         },
         {
           "isoCountryCode": "CG",
@@ -7528,7 +7528,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "64.82"
+          "fxRate": "64.66"
         },
         {
           "isoCountryCode": "CG",
@@ -7661,7 +7661,7 @@
           "countryDisplayName": "Georgia",
           "currency": "GEL",
           "currencyScale": 2,
-          "fxRate": "0.396"
+          "fxRate": "0.395"
         },
         {
           "isoCountryCode": "DE",
@@ -7675,7 +7675,7 @@
           "countryDisplayName": "Ghana",
           "currency": "GHS",
           "currencyScale": 2,
-          "fxRate": "1.71"
+          "fxRate": "1.72"
         },
         {
           "isoCountryCode": "GR",
@@ -8284,7 +8284,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -8622,7 +8622,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -8831,7 +8831,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -9027,7 +9027,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -9365,7 +9365,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -9574,7 +9574,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -9765,7 +9765,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -10103,7 +10103,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -10317,7 +10317,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -10503,7 +10503,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -10841,7 +10841,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -11055,7 +11055,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -11251,7 +11251,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -11589,7 +11589,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -11798,7 +11798,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -11955,7 +11955,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "1.33"
+          "fxRate": "1.32"
         },
         {
           "isoCountryCode": "CG",
@@ -12706,7 +12706,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -12950,7 +12950,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "146.24"
+          "fxRate": "146.74"
         },
         {
           "isoCountryCode": "LB",
@@ -13044,7 +13044,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -13105,7 +13105,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "18.61"
+          "fxRate": "18.48"
         },
         {
           "isoCountryCode": "KR",
@@ -13258,7 +13258,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -13444,7 +13444,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -13782,7 +13782,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -13996,7 +13996,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -14192,7 +14192,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -14530,7 +14530,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -14739,7 +14739,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -14935,7 +14935,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -15273,7 +15273,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -15482,7 +15482,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -15673,7 +15673,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -16011,7 +16011,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -16225,7 +16225,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -16416,7 +16416,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -16754,7 +16754,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -16968,7 +16968,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -17125,7 +17125,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "44.18"
+          "fxRate": "44.06"
         },
         {
           "isoCountryCode": "CG",
@@ -17258,7 +17258,7 @@
           "countryDisplayName": "Georgia",
           "currency": "GEL",
           "currencyScale": 2,
-          "fxRate": "0.273"
+          "fxRate": "0.272"
         },
         {
           "isoCountryCode": "DE",
@@ -17587,7 +17587,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "3.48"
+          "fxRate": "3.49"
         },
         {
           "isoCountryCode": "TG",
@@ -17842,7 +17842,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "111.65"
+          "fxRate": "111.37"
         },
         {
           "isoCountryCode": "CG",
@@ -17975,7 +17975,7 @@
           "countryDisplayName": "Georgia",
           "currency": "GEL",
           "currencyScale": 2,
-          "fxRate": "0.676"
+          "fxRate": "0.675"
         },
         {
           "isoCountryCode": "DE",
@@ -18304,7 +18304,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "8.63"
+          "fxRate": "8.64"
         },
         {
           "isoCountryCode": "TG",
@@ -18402,7 +18402,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "4.80"
+          "fxRate": "4.83"
         },
         {
           "isoCountryCode": "ZW",
@@ -18593,7 +18593,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -18931,7 +18931,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -19145,7 +19145,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -19302,7 +19302,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "91.90"
+          "fxRate": "91.66"
         },
         {
           "isoCountryCode": "CG",
@@ -19435,7 +19435,7 @@
           "countryDisplayName": "Georgia",
           "currency": "GEL",
           "currencyScale": 2,
-          "fxRate": "0.561"
+          "fxRate": "0.56"
         },
         {
           "isoCountryCode": "DE",
@@ -20053,7 +20053,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -20391,7 +20391,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -20605,7 +20605,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -20801,7 +20801,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -21139,7 +21139,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -21348,7 +21348,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -21539,7 +21539,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "489.78",
+          "fxRate": "488.52",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -21877,7 +21877,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1560.00"
+          "fxRate": "1550.00"
         },
         {
           "isoCountryCode": "PY",
@@ -22091,7 +22091,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "21.02"
+          "fxRate": "21.12"
         },
         {
           "isoCountryCode": "ZW",
@@ -22248,7 +22248,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "42.89"
+          "fxRate": "42.78"
         },
         {
           "isoCountryCode": "CG",
@@ -22381,7 +22381,7 @@
           "countryDisplayName": "Georgia",
           "currency": "GEL",
           "currencyScale": 2,
-          "fxRate": "0.262"
+          "fxRate": "0.261"
         },
         {
           "isoCountryCode": "DE",
@@ -22978,7 +22978,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "116.489"
+          "fxRate": "116.189"
         },
         {
           "isoCountryCode": "CG",
@@ -23410,7 +23410,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "4.45"
+          "fxRate": "4.42"
         },
         {
           "isoCountryCode": "KR",
@@ -23617,7 +23617,7 @@
           "countryDisplayName": "Belgium",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.872"
+          "fxRate": "0.871"
         },
         {
           "isoCountryCode": "BJ",
@@ -23734,7 +23734,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "425.42"
+          "fxRate": "424.33"
         },
         {
           "isoCountryCode": "CG",
@@ -23867,7 +23867,7 @@
           "countryDisplayName": "France",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.872"
+          "fxRate": "0.871"
         },
         {
           "isoCountryCode": "GA",
@@ -23909,7 +23909,7 @@
           "countryDisplayName": "Germany",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.872"
+          "fxRate": "0.871"
         },
         {
           "isoCountryCode": "GH",
@@ -23923,7 +23923,7 @@
           "countryDisplayName": "Greece",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.872"
+          "fxRate": "0.871"
         },
         {
           "isoCountryCode": "GT",
@@ -24017,14 +24017,14 @@
           "countryDisplayName": "Ireland",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.872"
+          "fxRate": "0.871"
         },
         {
           "isoCountryCode": "IT",
           "countryDisplayName": "Italy",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.872"
+          "fxRate": "0.871"
         },
         {
           "isoCountryCode": "CI",
@@ -24205,7 +24205,7 @@
           "countryDisplayName": "Mayotte",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.872"
+          "fxRate": "0.871"
         },
         {
           "isoCountryCode": "MX",
@@ -24253,7 +24253,7 @@
           "countryDisplayName": "Netherlands",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.872"
+          "fxRate": "0.871"
         },
         {
           "isoCountryCode": "NI",
@@ -24267,7 +24267,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1360.00"
+          "fxRate": "1351.23"
         },
         {
           "isoCountryCode": "PY",
@@ -24302,7 +24302,7 @@
           "countryDisplayName": "Portugal",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.872"
+          "fxRate": "0.871"
         },
         {
           "isoCountryCode": "RW",
@@ -24316,7 +24316,7 @@
           "countryDisplayName": "R\u00e9union",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.872"
+          "fxRate": "0.871"
         },
         {
           "isoCountryCode": "SN",
