@@ -407,7 +407,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "127.25",
+          "fxRate": "127.40",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -566,7 +566,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "202.65",
+          "fxRate": "203.10",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -1593,7 +1593,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "13.01"
+          "fxRate": "12.92"
         },
         {
           "isoCountryCode": "ZW",
@@ -2999,7 +2999,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "43.715"
+          "fxRate": "43.838"
         },
         {
           "isoCountryCode": "KR",
@@ -3034,7 +3034,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "88.00"
+          "fxRate": "88.22"
         },
         {
           "isoCountryCode": "TG",
@@ -4410,7 +4410,7 @@
           "countryDisplayName": "Mali",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "110.20"
+          "fxRate": "110.315"
         },
         {
           "isoCountryCode": "MR",
@@ -4571,7 +4571,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "6.35"
+          "fxRate": "6.37"
         },
         {
           "isoCountryCode": "TG",
@@ -7693,7 +7693,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "1.52"
+          "fxRate": "1.53"
         },
         {
           "isoCountryCode": "TG",
@@ -8417,7 +8417,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "2.481"
+          "fxRate": "2.482"
         },
         {
           "isoCountryCode": "KR",
@@ -8452,7 +8452,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "4.98"
+          "fxRate": "5.00"
         },
         {
           "isoCountryCode": "TG",
@@ -8550,7 +8550,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "2.81"
+          "fxRate": "2.80"
         },
         {
           "isoCountryCode": "ZW",
@@ -13706,7 +13706,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.04"
+          "fxRate": "144.38"
         },
         {
           "isoCountryCode": "LB",
@@ -18595,7 +18595,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "3.44"
+          "fxRate": "3.45"
         },
         {
           "isoCountryCode": "TG",
@@ -19354,7 +19354,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "8.51"
+          "fxRate": "8.54"
         },
         {
           "isoCountryCode": "TG",
@@ -20004,7 +20004,7 @@
           "countryDisplayName": "Mozambique",
           "currency": "MZN",
           "currencyScale": 0,
-          "fxRate": "76.39"
+          "fxRate": "76.23"
         },
         {
           "isoCountryCode": "NP",
@@ -20898,7 +20898,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "6.98"
+          "fxRate": "7.00"
         },
         {
           "isoCountryCode": "TG",
@@ -24887,7 +24887,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "5.08"
+          "fxRate": "5.07"
         },
         {
           "isoCountryCode": "ZW",
@@ -25377,7 +25377,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "96.17",
+          "fxRate": "96.35",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -25619,7 +25619,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "152.15",
+          "fxRate": "152.75",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
