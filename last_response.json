@@ -215,7 +215,7 @@
           "countryDisplayName": "Costa Rica",
           "currency": "CRC",
           "currencyScale": 2,
-          "fxRate": "600.369",
+          "fxRate": "600.441",
           "senderCurrencyFlatFee": "2.23",
           "feeSchedule": {
             "type": "standard",
@@ -393,21 +393,21 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "169.70"
+          "fxRate": "169.73"
         },
         {
           "isoCountryCode": "HN",
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "35.2719"
+          "fxRate": "35.1457"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "128.10",
+          "fxRate": "127.80",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -461,7 +461,7 @@
           "countryDisplayName": "Japan",
           "currency": "JPY",
           "currencyScale": 0,
-          "fxRate": "208.272"
+          "fxRate": "208.285"
         },
         {
           "isoCountryCode": "JO",
@@ -545,7 +545,7 @@
           "countryDisplayName": "Mexico",
           "currency": "MXN",
           "currencyScale": 2,
-          "fxRate": "24.14"
+          "fxRate": "24.16"
         },
         {
           "isoCountryCode": "MA",
@@ -585,7 +585,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1793.00"
+          "fxRate": "1800.00"
         },
         {
           "isoCountryCode": "PY",
@@ -599,7 +599,7 @@
           "countryDisplayName": "Peru",
           "currency": "PEN",
           "currencyScale": 2,
-          "fxRate": "4.495"
+          "fxRate": "4.501"
         },
         {
           "isoCountryCode": "PE",
@@ -627,7 +627,7 @@
           "countryDisplayName": "Rwanda",
           "currency": "RWF",
           "currencyScale": 0,
-          "fxRate": "1934.43"
+          "fxRate": "1933.91"
         },
         {
           "isoCountryCode": "RE",
@@ -655,7 +655,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "21.65"
+          "fxRate": "21.34"
         },
         {
           "isoCountryCode": "KR",
@@ -744,7 +744,7 @@
           "countryDisplayName": "Ukraine",
           "currency": "UAH",
           "currencyScale": 0,
-          "fxRate": "58.355"
+          "fxRate": "58.363"
         },
         {
           "isoCountryCode": "UY",
@@ -1210,14 +1210,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "18.6294"
+          "fxRate": "18.5601"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "67.51",
+          "fxRate": "67.55",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -1292,7 +1292,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "89.70"
+          "fxRate": "90.00"
         },
         {
           "isoCountryCode": "LB",
@@ -1418,7 +1418,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "43.30"
+          "fxRate": "43.40"
         },
         {
           "isoCountryCode": "PT",
@@ -1467,7 +1467,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "927.11"
+          "fxRate": "926.80"
         },
         {
           "isoCountryCode": "ES",
@@ -1997,14 +1997,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -2016,7 +2016,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -2070,7 +2070,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -2192,7 +2192,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -2218,7 +2218,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -2232,7 +2232,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -2253,7 +2253,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -2364,7 +2364,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -2474,7 +2474,7 @@
           "countryDisplayName": "Brazil",
           "currency": "BRL",
           "currencyScale": 2,
-          "fxRate": "13.095"
+          "fxRate": "13.096"
         },
         {
           "isoCountryCode": "BF",
@@ -3006,7 +3006,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "3513.85"
+          "fxRate": "3512.70"
         },
         {
           "isoCountryCode": "ES",
@@ -3034,7 +3034,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "88.02"
+          "fxRate": "87.98"
         },
         {
           "isoCountryCode": "TG",
@@ -3090,7 +3090,7 @@
           "countryDisplayName": "United Kingdom",
           "currency": "GBP",
           "currencyScale": 2,
-          "fxRate": "1.981"
+          "fxRate": "1.979"
         },
         {
           "isoCountryCode": "UY",
@@ -3536,14 +3536,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -3555,7 +3555,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -3609,7 +3609,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -3677,7 +3677,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.95"
+          "fxRate": "10.93"
         },
         {
           "isoCountryCode": "MZ",
@@ -3731,7 +3731,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -3757,7 +3757,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -3771,7 +3771,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -3792,7 +3792,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -3903,7 +3903,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -3945,7 +3945,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "301.31"
+          "fxRate": "301.30"
         },
         {
           "isoCountryCode": "AR",
@@ -3992,7 +3992,7 @@
           "countryDisplayName": "Benin",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "BO",
@@ -4013,7 +4013,7 @@
           "countryDisplayName": "Burkina Faso",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "KH",
@@ -4027,28 +4027,28 @@
           "countryDisplayName": "Cameroon",
           "currency": "XAF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "CF",
           "countryDisplayName": "Central African Republic",
           "currency": "XAF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "TD",
           "countryDisplayName": "Chad",
           "currency": "XAF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "CL",
           "countryDisplayName": "Chile",
           "currency": "CLP",
           "currencyScale": 0,
-          "fxRate": "193.94",
+          "fxRate": "193.93",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -4075,21 +4075,21 @@
           "countryDisplayName": "Colombia",
           "currency": "COP",
           "currencyScale": 0,
-          "fxRate": "638.02"
+          "fxRate": "638.00"
         },
         {
           "isoCountryCode": "KM",
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "87.345"
+          "fxRate": "87.343"
         },
         {
           "isoCountryCode": "CG",
           "countryDisplayName": "Congo",
           "currency": "XAF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "CR",
@@ -4148,7 +4148,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "10.403"
+          "fxRate": "10.402"
         },
         {
           "isoCountryCode": "EG",
@@ -4169,14 +4169,14 @@
           "countryDisplayName": "Equatorial Guinea",
           "currency": "XAF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "ET",
           "countryDisplayName": "Ethiopia",
           "currency": "ETB",
           "currencyScale": 2,
-          "fxRate": "34.209"
+          "fxRate": "34.208"
         },
         {
           "isoCountryCode": "FJ",
@@ -4197,7 +4197,7 @@
           "countryDisplayName": "Gabon",
           "currency": "XAF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "GM",
@@ -4260,14 +4260,14 @@
           "countryDisplayName": "Guinea",
           "currency": "GNF",
           "currencyScale": 0,
-          "fxRate": "1852.279"
+          "fxRate": "1852.242"
         },
         {
           "isoCountryCode": "GW",
           "countryDisplayName": "Guinea Bissau",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "HT",
@@ -4286,7 +4286,7 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "5.3287"
+          "fxRate": "5.3286"
         },
         {
           "isoCountryCode": "IN",
@@ -4305,7 +4305,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "3551.62"
+          "fxRate": "3551.55"
         },
         {
           "isoCountryCode": "IE",
@@ -4326,7 +4326,7 @@
           "countryDisplayName": "Ivory Coast",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "JM",
@@ -4347,7 +4347,7 @@
           "countryDisplayName": "Japan",
           "currency": "JPY",
           "currencyScale": 0,
-          "fxRate": "31.58"
+          "fxRate": "31.579"
         },
         {
           "isoCountryCode": "JO",
@@ -4368,7 +4368,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "25.769"
+          "fxRate": "25.768"
         },
         {
           "isoCountryCode": "LB",
@@ -4389,14 +4389,14 @@
           "countryDisplayName": "Madagascar",
           "currency": "MGA",
           "currencyScale": 0,
-          "fxRate": "867.374"
+          "fxRate": "867.357"
         },
         {
           "isoCountryCode": "MW",
           "countryDisplayName": "Malawi",
           "currency": "MWK",
           "currencyScale": 0,
-          "fxRate": "344.237"
+          "fxRate": "344.23"
         },
         {
           "isoCountryCode": "MY",
@@ -4410,7 +4410,7 @@
           "countryDisplayName": "Mali",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "115.066"
+          "fxRate": "115.064"
         },
         {
           "isoCountryCode": "MR",
@@ -4466,14 +4466,14 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "275.812"
+          "fxRate": "275.806"
         },
         {
           "isoCountryCode": "PY",
           "countryDisplayName": "Paraguay",
           "currency": "PYG",
           "currencyScale": 0,
-          "fxRate": "1138.998"
+          "fxRate": "1138.975"
         },
         {
           "isoCountryCode": "PE",
@@ -4508,7 +4508,7 @@
           "countryDisplayName": "Rwanda",
           "currency": "RWF",
           "currencyScale": 0,
-          "fxRate": "292.033"
+          "fxRate": "292.028"
         },
         {
           "isoCountryCode": "RE",
@@ -4522,7 +4522,7 @@
           "countryDisplayName": "Senegal",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "SL",
@@ -4543,7 +4543,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "266.18"
+          "fxRate": "266.09"
         },
         {
           "isoCountryCode": "ES",
@@ -4557,28 +4557,28 @@
           "countryDisplayName": "Sri Lanka",
           "currency": "LKR",
           "currencyScale": 2,
-          "fxRate": "65.684"
+          "fxRate": "65.683"
         },
         {
           "isoCountryCode": "TZ",
           "countryDisplayName": "Tanzania",
           "currency": "TZS",
           "currencyScale": 2,
-          "fxRate": "524.067"
+          "fxRate": "524.056"
         },
         {
           "isoCountryCode": "TH",
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "6.66"
+          "fxRate": "6.67"
         },
         {
           "isoCountryCode": "TG",
           "countryDisplayName": "Togo",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "116.231"
+          "fxRate": "116.229"
         },
         {
           "isoCountryCode": "TN",
@@ -4613,7 +4613,7 @@
           "countryDisplayName": "Uganda",
           "currency": "UGX",
           "currencyScale": 0,
-          "fxRate": "811.657"
+          "fxRate": "811.641"
         },
         {
           "isoCountryCode": "UA",
@@ -4655,7 +4655,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "5140.75"
+          "fxRate": "5140.65"
         },
         {
           "isoCountryCode": "VN",
@@ -4769,7 +4769,7 @@
           "countryDisplayName": "Bolivia",
           "currency": "BOB",
           "currencyScale": 2,
-          "fxRate": "7.663",
+          "fxRate": "7.662",
           "senderCurrencyFlatFee": "2.99",
           "feeSchedule": {
             "type": "standard",
@@ -4855,7 +4855,7 @@
           "countryDisplayName": "Chile",
           "currency": "CLP",
           "currencyScale": 0,
-          "fxRate": "681.47",
+          "fxRate": "681.57",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -4875,7 +4875,7 @@
           "countryDisplayName": "China",
           "currency": "CNY",
           "currencyScale": 2,
-          "fxRate": "4.57"
+          "fxRate": "4.58"
         },
         {
           "isoCountryCode": "CO",
@@ -4889,7 +4889,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "303.831"
+          "fxRate": "303.874"
         },
         {
           "isoCountryCode": "CG",
@@ -4903,7 +4903,7 @@
           "countryDisplayName": "Costa Rica",
           "currency": "CRC",
           "currencyScale": 2,
-          "fxRate": "318.248",
+          "fxRate": "318.331",
           "senderCurrencyFlatFee": "4.21",
           "feeSchedule": {
             "type": "standard",
@@ -5088,14 +5088,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "18.6972"
+          "fxRate": "18.6329"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "67.81",
+          "fxRate": "68.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -5149,7 +5149,7 @@
           "countryDisplayName": "Japan",
           "currency": "JPY",
           "currencyScale": 0,
-          "fxRate": "110.402"
+          "fxRate": "110.425"
         },
         {
           "isoCountryCode": "JO",
@@ -5170,7 +5170,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "90.45"
+          "fxRate": "90.25"
         },
         {
           "isoCountryCode": "LB",
@@ -5233,7 +5233,7 @@
           "countryDisplayName": "Mexico",
           "currency": "MXN",
           "currencyScale": 2,
-          "fxRate": "12.85"
+          "fxRate": "12.75"
         },
         {
           "isoCountryCode": "MA",
@@ -5275,7 +5275,7 @@
           "countryDisplayName": "Paraguay",
           "currency": "PYG",
           "currencyScale": 0,
-          "fxRate": "3982.161"
+          "fxRate": "3982.72"
         },
         {
           "isoCountryCode": "PE",
@@ -5310,7 +5310,7 @@
           "countryDisplayName": "Rwanda",
           "currency": "RWF",
           "currencyScale": 0,
-          "fxRate": "1023.348"
+          "fxRate": "1023.217"
         },
         {
           "isoCountryCode": "RE",
@@ -5345,7 +5345,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "930.31"
+          "fxRate": "930.44"
         },
         {
           "isoCountryCode": "ES",
@@ -5871,14 +5871,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -5890,7 +5890,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -5944,7 +5944,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -6066,7 +6066,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -6092,7 +6092,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -6106,7 +6106,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -6127,7 +6127,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -6233,7 +6233,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -6656,14 +6656,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -6675,7 +6675,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -6729,7 +6729,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -6851,7 +6851,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -6877,7 +6877,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -6891,7 +6891,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -6912,7 +6912,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -7018,7 +7018,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -7406,7 +7406,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "5.89"
+          "fxRate": "5.90"
         },
         {
           "isoCountryCode": "HN",
@@ -7665,7 +7665,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "61.00"
+          "fxRate": "60.98"
         },
         {
           "isoCountryCode": "ES",
@@ -7728,7 +7728,7 @@
           "countryDisplayName": "T\u00fcrkiye",
           "currency": "TRY",
           "currencyScale": 2,
-          "fxRate": "2.253"
+          "fxRate": "2.25"
         },
         {
           "isoCountryCode": "UG",
@@ -8172,7 +8172,7 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "3.9971"
+          "fxRate": "3.9828"
         },
         {
           "isoCountryCode": "IN",
@@ -8424,7 +8424,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "198.95"
+          "fxRate": "198.88"
         },
         {
           "isoCountryCode": "ES",
@@ -8445,7 +8445,7 @@
           "countryDisplayName": "Tanzania",
           "currency": "TZS",
           "currencyScale": 2,
-          "fxRate": "392.58"
+          "fxRate": "391.70"
         },
         {
           "isoCountryCode": "TH",
@@ -8959,14 +8959,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -8978,7 +8978,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -9032,7 +9032,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -9154,7 +9154,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -9180,7 +9180,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -9194,7 +9194,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -9215,7 +9215,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -9321,7 +9321,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -9744,14 +9744,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -9763,7 +9763,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -9817,7 +9817,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -9939,7 +9939,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -9965,7 +9965,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -9979,7 +9979,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -10000,7 +10000,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -10106,7 +10106,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -10524,14 +10524,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -10543,7 +10543,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -10597,7 +10597,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -10719,7 +10719,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -10745,7 +10745,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -10759,7 +10759,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -10780,7 +10780,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -10891,7 +10891,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -11304,14 +11304,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -11323,7 +11323,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -11377,7 +11377,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -11445,14 +11445,14 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.95"
+          "fxRate": "10.93"
         },
         {
           "isoCountryCode": "MZ",
           "countryDisplayName": "Mozambique",
           "currency": "MZN",
           "currencyScale": 0,
-          "fxRate": "75.39"
+          "fxRate": "75.71"
         },
         {
           "isoCountryCode": "NP",
@@ -11499,7 +11499,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -11525,7 +11525,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -11539,7 +11539,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -11560,7 +11560,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -11671,7 +11671,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -12094,14 +12094,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -12113,7 +12113,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -12167,7 +12167,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -12289,7 +12289,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -12315,7 +12315,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -12329,7 +12329,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -12350,7 +12350,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -12456,7 +12456,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -12851,7 +12851,7 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "0.0819"
+          "fxRate": "0.0816"
         },
         {
           "isoCountryCode": "IN",
@@ -13103,7 +13103,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "4.034"
+          "fxRate": "4.033"
         },
         {
           "isoCountryCode": "ES",
@@ -13633,14 +13633,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -13652,7 +13652,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -13706,7 +13706,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "145.06"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -13828,7 +13828,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -13854,7 +13854,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -13868,7 +13868,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -13889,7 +13889,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -14000,7 +14000,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -14413,14 +14413,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -14432,7 +14432,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -14486,7 +14486,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -14608,7 +14608,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -14634,7 +14634,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -14648,7 +14648,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -14669,7 +14669,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -14780,7 +14780,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -15203,14 +15203,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -15222,7 +15222,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -15276,7 +15276,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -15398,7 +15398,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -15424,7 +15424,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -15438,7 +15438,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -15459,7 +15459,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -15565,7 +15565,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -15988,14 +15988,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -16007,7 +16007,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -16061,7 +16061,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -16183,7 +16183,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -16209,7 +16209,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -16223,7 +16223,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -16244,7 +16244,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -16350,7 +16350,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -16768,14 +16768,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -16787,7 +16787,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -16841,7 +16841,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -16963,7 +16963,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -16989,7 +16989,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -17003,7 +17003,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -17024,7 +17024,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -17135,7 +17135,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -17553,14 +17553,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -17572,7 +17572,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -17626,7 +17626,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -17694,7 +17694,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.95"
+          "fxRate": "10.93"
         },
         {
           "isoCountryCode": "MZ",
@@ -17748,7 +17748,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -17774,7 +17774,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -17788,7 +17788,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -17809,7 +17809,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -17920,7 +17920,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -18315,7 +18315,7 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "2.7908"
+          "fxRate": "2.7809"
         },
         {
           "isoCountryCode": "IN",
@@ -18567,7 +18567,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "137.505"
+          "fxRate": "137.459"
         },
         {
           "isoCountryCode": "ES",
@@ -18969,7 +18969,7 @@
           "countryDisplayName": "Ethiopia",
           "currency": "ETB",
           "currencyScale": 2,
-          "fxRate": "43.20"
+          "fxRate": "43.55"
         },
         {
           "isoCountryCode": "FJ",
@@ -19074,7 +19074,7 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "6.8091"
+          "fxRate": "6.7845"
         },
         {
           "isoCountryCode": "IN",
@@ -19326,7 +19326,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "338.90"
+          "fxRate": "338.79"
         },
         {
           "isoCountryCode": "ES",
@@ -19389,7 +19389,7 @@
           "countryDisplayName": "T\u00fcrkiye",
           "currency": "TRY",
           "currencyScale": 2,
-          "fxRate": "12.453"
+          "fxRate": "12.44"
         },
         {
           "isoCountryCode": "UG",
@@ -19438,7 +19438,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "6545.41"
+          "fxRate": "6545.21"
         },
         {
           "isoCountryCode": "VN",
@@ -19856,14 +19856,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -19875,7 +19875,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -19929,7 +19929,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -20004,7 +20004,7 @@
           "countryDisplayName": "Mozambique",
           "currency": "MZN",
           "currencyScale": 0,
-          "fxRate": "76.01"
+          "fxRate": "76.24"
         },
         {
           "isoCountryCode": "NP",
@@ -20051,7 +20051,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -20077,7 +20077,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -20091,7 +20091,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -20112,7 +20112,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -20223,7 +20223,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -20317,7 +20317,7 @@
           "countryDisplayName": "Benin",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "120.38"
+          "fxRate": "120.40"
         },
         {
           "isoCountryCode": "BO",
@@ -20350,7 +20350,7 @@
           "countryDisplayName": "Burkina Faso",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "120.38"
+          "fxRate": "120.40"
         },
         {
           "isoCountryCode": "KH",
@@ -20485,7 +20485,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "10.937"
+          "fxRate": "10.94"
         },
         {
           "isoCountryCode": "EG",
@@ -20604,7 +20604,7 @@
           "countryDisplayName": "Guinea Bissau",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "120.38"
+          "fxRate": "120.40"
         },
         {
           "isoCountryCode": "HT",
@@ -20653,7 +20653,7 @@
           "countryDisplayName": "Ivory Coast",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "120.38"
+          "fxRate": "120.40"
         },
         {
           "isoCountryCode": "JM",
@@ -20674,7 +20674,7 @@
           "countryDisplayName": "Japan",
           "currency": "JPY",
           "currencyScale": 0,
-          "fxRate": "33.043"
+          "fxRate": "33.045"
         },
         {
           "isoCountryCode": "JO",
@@ -20737,7 +20737,7 @@
           "countryDisplayName": "Mali",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "120.38"
+          "fxRate": "120.40"
         },
         {
           "isoCountryCode": "MR",
@@ -20849,7 +20849,7 @@
           "countryDisplayName": "Senegal",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "120.38"
+          "fxRate": "120.40"
         },
         {
           "isoCountryCode": "SL",
@@ -20870,7 +20870,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "278.53"
+          "fxRate": "278.44"
         },
         {
           "isoCountryCode": "ES",
@@ -20891,7 +20891,7 @@
           "countryDisplayName": "Tanzania",
           "currency": "TZS",
           "currencyScale": 2,
-          "fxRate": "548.04"
+          "fxRate": "548.38"
         },
         {
           "isoCountryCode": "TH",
@@ -20905,7 +20905,7 @@
           "countryDisplayName": "Togo",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "120.38"
+          "fxRate": "120.40"
         },
         {
           "isoCountryCode": "TN",
@@ -20947,7 +20947,7 @@
           "countryDisplayName": "Ukraine",
           "currency": "UAH",
           "currencyScale": 0,
-          "fxRate": "9.258"
+          "fxRate": "9.259"
         },
         {
           "isoCountryCode": "GB",
@@ -21400,14 +21400,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -21419,7 +21419,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -21473,7 +21473,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -21595,7 +21595,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -21621,7 +21621,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -21635,7 +21635,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -21656,7 +21656,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -21767,7 +21767,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -22190,14 +22190,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -22209,7 +22209,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -22263,7 +22263,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -22385,7 +22385,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -22411,7 +22411,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -22425,7 +22425,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -22446,7 +22446,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -22552,7 +22552,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -22970,14 +22970,14 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "29.8831"
+          "fxRate": "29.7722"
         },
         {
           "isoCountryCode": "IN",
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "108.21",
+          "fxRate": "108.60",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -22989,7 +22989,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "20000.00"
+          "fxRate": "19900.00"
         },
         {
           "isoCountryCode": "CI",
@@ -23043,7 +23043,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "144.50"
+          "fxRate": "144.20"
         },
         {
           "isoCountryCode": "LB",
@@ -23165,7 +23165,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "69.60"
+          "fxRate": "69.50"
         },
         {
           "isoCountryCode": "RW",
@@ -23191,7 +23191,7 @@
           "countryDisplayName": "Sierra Leone",
           "currency": "SLE",
           "currencyScale": 2,
-          "fxRate": "26.259"
+          "fxRate": "26.256"
         },
         {
           "isoCountryCode": "ZA",
@@ -23205,7 +23205,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1487.17"
+          "fxRate": "1486.68"
         },
         {
           "isoCountryCode": "LK",
@@ -23226,7 +23226,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "37.70",
+          "fxRate": "37.50",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -23337,7 +23337,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "28850.00"
+          "fxRate": "28800.00"
         },
         {
           "isoCountryCode": "VN",
@@ -23704,14 +23704,14 @@
           "countryDisplayName": "Guatemala",
           "currency": "GTQ",
           "currencyScale": 2,
-          "fxRate": "0.75"
+          "fxRate": "0.76"
         },
         {
           "isoCountryCode": "GN",
           "countryDisplayName": "Guinea",
           "currency": "GNF",
           "currencyScale": 0,
-          "fxRate": "919.35"
+          "fxRate": "923.83"
         },
         {
           "isoCountryCode": "GW",
@@ -23774,7 +23774,7 @@
           "countryDisplayName": "Jamaica",
           "currency": "JMD",
           "currencyScale": 2,
-          "fxRate": "15.67"
+          "fxRate": "15.68"
         },
         {
           "isoCountryCode": "JM",
@@ -23788,7 +23788,7 @@
           "countryDisplayName": "Japan",
           "currency": "JPY",
           "currencyScale": 0,
-          "fxRate": "15.75"
+          "fxRate": "15.751"
         },
         {
           "isoCountryCode": "JO",
@@ -23984,7 +23984,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "132.087"
+          "fxRate": "132.044"
         },
         {
           "isoCountryCode": "ES",
@@ -24005,14 +24005,14 @@
           "countryDisplayName": "Tanzania",
           "currency": "TZS",
           "currencyScale": 2,
-          "fxRate": "262.00"
+          "fxRate": "261.38"
         },
         {
           "isoCountryCode": "TH",
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "3.32"
+          "fxRate": "3.33"
         },
         {
           "isoCountryCode": "TG",
@@ -24586,7 +24586,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "35.05"
+          "fxRate": "35.03"
         },
         {
           "isoCountryCode": "LB",
@@ -24761,7 +24761,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "361.46"
+          "fxRate": "361.34"
         },
         {
           "isoCountryCode": "ES",
@@ -25410,7 +25410,7 @@
           "countryDisplayName": "Ivory Coast",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "580.00"
+          "fxRate": "581.50"
         },
         {
           "isoCountryCode": "JM",
@@ -25477,7 +25477,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "128.50"
+          "fxRate": "128.40"
         },
         {
           "isoCountryCode": "LB",
@@ -25605,7 +25605,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "9.83"
+          "fxRate": "9.82"
         },
         {
           "isoCountryCode": "MZ",
@@ -25681,7 +25681,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "62.40"
+          "fxRate": "62.30"
         },
         {
           "isoCountryCode": "PT",
@@ -25709,7 +25709,7 @@
           "countryDisplayName": "Senegal",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "582.00"
+          "fxRate": "581.50"
         },
         {
           "isoCountryCode": "SL",
@@ -25730,7 +25730,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1327.47"
+          "fxRate": "1327.04"
         },
         {
           "isoCountryCode": "ES",
