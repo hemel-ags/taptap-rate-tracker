@@ -10,7 +10,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "367.00",
+          "fxRate": "366.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -407,7 +407,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "126.00",
+          "fxRate": "126.60",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -468,14 +468,14 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.941"
+          "fxRate": "0.94"
         },
         {
           "isoCountryCode": "JO",
           "countryDisplayName": "Jordan",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.33"
+          "fxRate": "1.327"
         },
         {
           "isoCountryCode": "KE",
@@ -489,7 +489,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.31"
+          "fxRate": "1.304"
         },
         {
           "isoCountryCode": "LR",
@@ -566,7 +566,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "201.00",
+          "fxRate": "201.50",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -585,7 +585,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1805.00"
+          "fxRate": "1800.00"
         },
         {
           "isoCountryCode": "PY",
@@ -655,7 +655,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "21.59"
+          "fxRate": "21.82"
         },
         {
           "isoCountryCode": "KR",
@@ -1285,7 +1285,7 @@
           "countryDisplayName": "Jordan",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "0.70"
+          "fxRate": "0.696"
         },
         {
           "isoCountryCode": "KE",
@@ -1299,7 +1299,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "0.683"
+          "fxRate": "0.682"
         },
         {
           "isoCountryCode": "LR",
@@ -1376,7 +1376,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "105.50"
+          "fxRate": "104.50"
         },
         {
           "isoCountryCode": "NL",
@@ -1390,7 +1390,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "957.00"
+          "fxRate": "940.00"
         },
         {
           "isoCountryCode": "PY",
@@ -1593,7 +1593,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "13.18"
+          "fxRate": "13.25"
         },
         {
           "isoCountryCode": "ZW",
@@ -2004,7 +2004,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -2056,7 +2056,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -2077,7 +2077,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -2152,7 +2152,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -2452,7 +2452,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "328.50"
+          "fxRate": "329.00"
         },
         {
           "isoCountryCode": "BE",
@@ -2769,7 +2769,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "251.84",
+          "fxRate": "251.50",
           "senderCurrencyFlatFee": "0.75",
           "feeSchedule": {
             "type": "standard",
@@ -2842,7 +2842,7 @@
           "countryDisplayName": "Jordan",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "2.655"
+          "fxRate": "2.642"
         },
         {
           "isoCountryCode": "KE",
@@ -3032,7 +3032,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "43.017"
+          "fxRate": "43.11"
         },
         {
           "isoCountryCode": "KR",
@@ -3072,7 +3072,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "88.05",
+          "fxRate": "88.00",
           "senderCurrencyFlatFee": "1.90",
           "feeSchedule": {
             "type": "standard",
@@ -3586,7 +3586,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -3638,7 +3638,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -3659,7 +3659,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -3734,7 +3734,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -4453,7 +4453,7 @@
           "countryDisplayName": "Mali",
           "currency": "XOF",
           "currencyScale": 0,
-          "fxRate": "112.836"
+          "fxRate": "113.394"
         },
         {
           "isoCountryCode": "MR",
@@ -4614,7 +4614,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "6.59"
+          "fxRate": "6.58"
         },
         {
           "isoCountryCode": "TG",
@@ -5220,7 +5220,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "0.692"
+          "fxRate": "0.691"
         },
         {
           "isoCountryCode": "LR",
@@ -5311,7 +5311,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "960.00"
+          "fxRate": "950.00"
         },
         {
           "isoCountryCode": "PY",
@@ -5921,7 +5921,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -5973,7 +5973,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -5994,7 +5994,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -6069,7 +6069,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -6706,7 +6706,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -6758,7 +6758,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -6779,7 +6779,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -6854,7 +6854,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -7414,7 +7414,7 @@
           "countryDisplayName": "Ghana",
           "currency": "GHS",
           "currencyScale": 2,
-          "fxRate": "0.54"
+          "fxRate": "0.53"
         },
         {
           "isoCountryCode": "GR",
@@ -8173,7 +8173,7 @@
           "countryDisplayName": "Ghana",
           "currency": "GHS",
           "currencyScale": 2,
-          "fxRate": "1.70"
+          "fxRate": "1.71"
         },
         {
           "isoCountryCode": "GR",
@@ -8460,7 +8460,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "2.45"
+          "fxRate": "2.455"
         },
         {
           "isoCountryCode": "KR",
@@ -8593,7 +8593,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "2.85"
+          "fxRate": "2.86"
         },
         {
           "isoCountryCode": "ZW",
@@ -9009,7 +9009,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -9061,7 +9061,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -9082,7 +9082,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -9157,7 +9157,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -9794,7 +9794,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -9846,7 +9846,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -9867,7 +9867,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -9942,7 +9942,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -10574,7 +10574,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -10626,7 +10626,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -10647,7 +10647,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -10722,7 +10722,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -11354,7 +11354,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -11406,7 +11406,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -11427,7 +11427,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -11502,7 +11502,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -12144,7 +12144,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -12196,7 +12196,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -12217,7 +12217,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -12292,7 +12292,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -13683,7 +13683,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -13735,7 +13735,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -13749,14 +13749,14 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "145.75"
+          "fxRate": "141.19"
         },
         {
           "isoCountryCode": "LB",
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -13831,7 +13831,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -14463,7 +14463,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -14515,7 +14515,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -14536,7 +14536,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -14611,7 +14611,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "0.49",
           "feeSchedule": {
             "type": "standard",
@@ -15253,7 +15253,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -15305,7 +15305,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -15326,7 +15326,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -15401,7 +15401,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -16038,7 +16038,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -16090,7 +16090,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -16111,7 +16111,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -16186,7 +16186,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -16818,7 +16818,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -16870,7 +16870,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -16891,7 +16891,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -16966,7 +16966,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -17603,7 +17603,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -17655,7 +17655,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -17676,7 +17676,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -17751,7 +17751,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -18575,7 +18575,7 @@
           "countryDisplayName": "Rwanda",
           "currency": "RWF",
           "currencyScale": 0,
-          "fxRate": "153.78"
+          "fxRate": "154.25"
         },
         {
           "isoCountryCode": "RE",
@@ -19906,7 +19906,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -19958,7 +19958,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -19979,7 +19979,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -20054,7 +20054,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "0.49",
           "feeSchedule": {
             "type": "standard",
@@ -21450,7 +21450,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -21502,7 +21502,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -21523,7 +21523,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -21598,7 +21598,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -22240,7 +22240,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -22292,7 +22292,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -22313,7 +22313,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -22388,7 +22388,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -23020,7 +23020,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "106.51",
+          "fxRate": "107.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -23072,7 +23072,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.791"
+          "fxRate": "0.79"
         },
         {
           "isoCountryCode": "JO",
@@ -23093,7 +23093,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.103"
+          "fxRate": "1.101"
         },
         {
           "isoCountryCode": "LR",
@@ -23168,7 +23168,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "170.00",
+          "fxRate": "170.25",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -24174,7 +24174,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "75.80",
+          "fxRate": "75.90",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -24554,7 +24554,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "26.00",
+          "fxRate": "25.88",
           "senderCurrencyFlatFee": "5.00",
           "feeSchedule": {
             "type": "standard",
@@ -24713,7 +24713,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "41.25"
+          "fxRate": "41.00"
         },
         {
           "isoCountryCode": "NL",
@@ -25662,7 +25662,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "151.00",
+          "fxRate": "150.35",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -25696,7 +25696,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1352.00"
+          "fxRate": "1350.00"
         },
         {
           "isoCountryCode": "PY",
@@ -25766,7 +25766,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "16.06"
+          "fxRate": "16.41"
         },
         {
           "isoCountryCode": "KR",
@@ -25929,7 +25929,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "18.98"
+          "fxRate": "19.40"
         },
         {
           "isoCountryCode": "ZW",
