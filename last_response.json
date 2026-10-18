@@ -730,7 +730,7 @@
           "countryDisplayName": "T\u00fcrkiye",
           "currency": "TRY",
           "currencyScale": 2,
-          "fxRate": "65.85"
+          "fxRate": "65.40"
         },
         {
           "isoCountryCode": "UG",
@@ -1460,7 +1460,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "11.33"
+          "fxRate": "11.36"
         },
         {
           "isoCountryCode": "KR",
@@ -2138,7 +2138,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.92"
+          "fxRate": "10.86"
         },
         {
           "isoCountryCode": "MZ",
@@ -4488,7 +4488,7 @@
           "countryDisplayName": "Mozambique",
           "currency": "MZN",
           "currencyScale": 0,
-          "fxRate": "13.27"
+          "fxRate": "13.37"
         },
         {
           "isoCountryCode": "NP",
@@ -6055,7 +6055,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.92"
+          "fxRate": "10.86"
         },
         {
           "isoCountryCode": "MZ",
@@ -6840,7 +6840,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.92"
+          "fxRate": "10.86"
         },
         {
           "isoCountryCode": "MZ",
@@ -7701,7 +7701,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "0.753"
+          "fxRate": "0.754"
         },
         {
           "isoCountryCode": "KR",
@@ -9143,7 +9143,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.92"
+          "fxRate": "10.86"
         },
         {
           "isoCountryCode": "MZ",
@@ -9928,7 +9928,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.92"
+          "fxRate": "10.86"
         },
         {
           "isoCountryCode": "MZ",
@@ -12278,7 +12278,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.92"
+          "fxRate": "10.86"
         },
         {
           "isoCountryCode": "MZ",
@@ -13749,7 +13749,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "141.19"
+          "fxRate": "142.72"
         },
         {
           "isoCountryCode": "LB",
@@ -13817,7 +13817,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.92"
+          "fxRate": "10.86"
         },
         {
           "isoCountryCode": "MZ",
@@ -15387,7 +15387,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.92"
+          "fxRate": "10.86"
         },
         {
           "isoCountryCode": "MZ",
@@ -16172,7 +16172,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.92"
+          "fxRate": "10.86"
         },
         {
           "isoCountryCode": "MZ",
@@ -18575,7 +18575,7 @@
           "countryDisplayName": "Rwanda",
           "currency": "RWF",
           "currencyScale": 0,
-          "fxRate": "154.25"
+          "fxRate": "153.78"
         },
         {
           "isoCountryCode": "RE",
@@ -18603,7 +18603,7 @@
           "countryDisplayName": "South Africa",
           "currency": "ZAR",
           "currencyScale": 0,
-          "fxRate": "1.73"
+          "fxRate": "1.732"
         },
         {
           "isoCountryCode": "KR",
@@ -20040,14 +20040,14 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.92"
+          "fxRate": "10.86"
         },
         {
           "isoCountryCode": "MZ",
           "countryDisplayName": "Mozambique",
           "currency": "MZN",
           "currencyScale": 0,
-          "fxRate": "76.43"
+          "fxRate": "76.17"
         },
         {
           "isoCountryCode": "NP",
@@ -22374,7 +22374,7 @@
           "countryDisplayName": "Morocco",
           "currency": "MAD",
           "currencyScale": 2,
-          "fxRate": "10.92"
+          "fxRate": "10.86"
         },
         {
           "isoCountryCode": "MZ",
@@ -23936,7 +23936,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "15.16"
+          "fxRate": "15.19"
         },
         {
           "isoCountryCode": "NL",
@@ -25794,7 +25794,7 @@
           "countryDisplayName": "Tanzania",
           "currency": "TZS",
           "currencyScale": 2,
-          "fxRate": "2607.00"
+          "fxRate": "2610.00"
         },
         {
           "isoCountryCode": "TH",
@@ -25929,7 +25929,7 @@
           "countryDisplayName": "Zambia",
           "currency": "ZMW",
           "currencyScale": 0,
-          "fxRate": "19.40"
+          "fxRate": "18.98"
         },
         {
           "isoCountryCode": "ZW",
