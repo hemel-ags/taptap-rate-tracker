@@ -267,7 +267,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "70.60"
+          "fxRate": "70.50"
         },
         {
           "isoCountryCode": "EG",
@@ -489,7 +489,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "1.298"
+          "fxRate": "1.297"
         },
         {
           "isoCountryCode": "LR",
@@ -798,7 +798,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "33832.29"
+          "fxRate": "33737.41"
         },
         {
           "isoCountryCode": "VN",
@@ -833,7 +833,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "188.00",
+          "fxRate": "187.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -884,7 +884,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "84.15"
+          "fxRate": "84.00"
         },
         {
           "isoCountryCode": "BE",
@@ -1091,7 +1091,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "36.25"
+          "fxRate": "36.20"
         },
         {
           "isoCountryCode": "EG",
@@ -1292,7 +1292,7 @@
           "countryDisplayName": "Jordan",
           "currency": "JOD",
           "currencyScale": 2,
-          "fxRate": "0.48"
+          "fxRate": "0.4788"
         },
         {
           "isoCountryCode": "JO",
@@ -1390,7 +1390,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "101.50"
+          "fxRate": "101.00"
         },
         {
           "isoCountryCode": "NL",
@@ -1642,7 +1642,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -1693,7 +1693,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -1908,7 +1908,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -2180,7 +2180,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -3027,7 +3027,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "169.98",
+          "fxRate": "169.50",
           "senderCurrencyFlatFee": "0.50",
           "feeSchedule": {
             "type": "standard",
@@ -3252,7 +3252,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -3303,7 +3303,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -3518,7 +3518,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -3790,7 +3790,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -4837,7 +4837,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "1077.042",
+          "fxRate": "1076.967",
           "senderCurrencyFlatFee": "4.99",
           "feeSchedule": {
             "type": "standard",
@@ -4875,7 +4875,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "86.25"
+          "fxRate": "86.15"
         },
         {
           "isoCountryCode": "BE",
@@ -4896,7 +4896,7 @@
           "countryDisplayName": "Bolivia",
           "currency": "BOB",
           "currencyScale": 2,
-          "fxRate": "8.117",
+          "fxRate": "8.116",
           "senderCurrencyFlatFee": "2.99",
           "feeSchedule": {
             "type": "standard",
@@ -4982,7 +4982,7 @@
           "countryDisplayName": "Chile",
           "currency": "CLP",
           "currencyScale": 0,
-          "fxRate": "693.81",
+          "fxRate": "693.76",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -5016,7 +5016,7 @@
           "countryDisplayName": "Comoros",
           "currency": "KMF",
           "currencyScale": 0,
-          "fxRate": "308.492"
+          "fxRate": "308.47"
         },
         {
           "isoCountryCode": "CG",
@@ -5030,7 +5030,7 @@
           "countryDisplayName": "Costa Rica",
           "currency": "CRC",
           "currencyScale": 2,
-          "fxRate": "315.626",
+          "fxRate": "315.604",
           "senderCurrencyFlatFee": "4.21",
           "feeSchedule": {
             "type": "standard",
@@ -5215,7 +5215,7 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "18.6936"
+          "fxRate": "18.6923"
         },
         {
           "isoCountryCode": "IN",
@@ -5276,7 +5276,7 @@
           "countryDisplayName": "Japan",
           "currency": "JPY",
           "currencyScale": 0,
-          "fxRate": "111.365"
+          "fxRate": "111.358"
         },
         {
           "isoCountryCode": "JO",
@@ -5304,7 +5304,7 @@
           "countryDisplayName": "Lebanon",
           "currency": "USD",
           "currencyScale": 2,
-          "fxRate": "0.688"
+          "fxRate": "0.686"
         },
         {
           "isoCountryCode": "LR",
@@ -5325,7 +5325,7 @@
           "countryDisplayName": "Malawi",
           "currency": "MWK",
           "currencyScale": 0,
-          "fxRate": "1210.243"
+          "fxRate": "1210.159"
         },
         {
           "isoCountryCode": "MY",
@@ -5402,7 +5402,7 @@
           "countryDisplayName": "Paraguay",
           "currency": "PYG",
           "currencyScale": 0,
-          "fxRate": "4306.07"
+          "fxRate": "4305.768"
         },
         {
           "isoCountryCode": "PE",
@@ -5437,7 +5437,7 @@
           "countryDisplayName": "Rwanda",
           "currency": "RWF",
           "currencyScale": 0,
-          "fxRate": "1023.815"
+          "fxRate": "1023.743"
         },
         {
           "isoCountryCode": "RE",
@@ -5486,7 +5486,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "926.23"
+          "fxRate": "926.17"
         },
         {
           "isoCountryCode": "ES",
@@ -5675,7 +5675,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -5895,7 +5895,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -6167,7 +6167,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -6474,7 +6474,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -6694,7 +6694,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -6966,7 +6966,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -8819,7 +8819,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -9039,7 +9039,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -9311,7 +9311,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -9618,7 +9618,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -9838,7 +9838,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -10110,7 +10110,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -10366,7 +10366,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -10417,7 +10417,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.20"
+          "fxRate": "138.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -10632,7 +10632,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -10904,7 +10904,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -11165,7 +11165,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -11426,7 +11426,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -11698,7 +11698,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -11959,7 +11959,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -12010,7 +12010,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.15"
+          "fxRate": "138.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -12230,7 +12230,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -12502,7 +12502,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -13531,7 +13531,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -13582,7 +13582,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -13797,7 +13797,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -13987,7 +13987,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "142.67"
+          "fxRate": "141.82"
         },
         {
           "isoCountryCode": "LB",
@@ -14069,7 +14069,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -14330,7 +14330,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "306.00",
+          "fxRate": "305.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -14381,7 +14381,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.25"
+          "fxRate": "138.20"
         },
         {
           "isoCountryCode": "BJ",
@@ -14591,7 +14591,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -14863,7 +14863,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.50",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "0.49",
           "feeSchedule": {
             "type": "standard",
@@ -15175,7 +15175,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -15395,7 +15395,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -15667,7 +15667,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -15974,7 +15974,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -16194,7 +16194,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -16466,7 +16466,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -16722,7 +16722,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -16773,7 +16773,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.20"
+          "fxRate": "138.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -16988,7 +16988,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -17260,7 +17260,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -17521,7 +17521,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -17572,7 +17572,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -17787,7 +17787,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -18059,7 +18059,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -19866,7 +19866,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -19917,7 +19917,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.20"
+          "fxRate": "138.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -20132,7 +20132,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -21438,7 +21438,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -21489,7 +21489,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.20"
+          "fxRate": "138.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -21704,7 +21704,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -21976,7 +21976,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -22237,7 +22237,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -22288,7 +22288,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -22508,7 +22508,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -22780,7 +22780,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -23036,7 +23036,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "305.00",
+          "fxRate": "304.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -23087,7 +23087,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "138.00"
+          "fxRate": "137.75"
         },
         {
           "isoCountryCode": "BJ",
@@ -23302,7 +23302,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "59.15"
+          "fxRate": "58.90"
         },
         {
           "isoCountryCode": "EG",
@@ -23574,7 +23574,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "165.00",
+          "fxRate": "164.00",
           "senderCurrencyFlatFee": "1.49",
           "feeSchedule": {
             "type": "standard",
@@ -24608,7 +24608,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "75.80",
+          "fxRate": "75.60",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -24848,7 +24848,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "14.52"
+          "fxRate": "14.53"
         },
         {
           "isoCountryCode": "EG",
@@ -25000,7 +25000,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "4930.87"
+          "fxRate": "4927.12"
         },
         {
           "isoCountryCode": "IE",
@@ -25392,7 +25392,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "276.00",
+          "fxRate": "275.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -25854,7 +25854,7 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "26.939"
+          "fxRate": "26.9268"
         },
         {
           "isoCountryCode": "IN",
@@ -26355,7 +26355,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1011.00",
+          "fxRate": "1021.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
