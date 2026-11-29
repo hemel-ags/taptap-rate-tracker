@@ -30,7 +30,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "2094.658",
+          "fxRate": "2100.601",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -372,7 +372,7 @@
           "countryDisplayName": "Guatemala",
           "currency": "GTQ",
           "currencyScale": 2,
-          "fxRate": "9.91"
+          "fxRate": "9.93"
         },
         {
           "isoCountryCode": "GN",
@@ -641,7 +641,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.89"
+          "fxRate": "4.892"
         },
         {
           "isoCountryCode": "SN",
@@ -805,7 +805,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "33959.74"
+          "fxRate": "33897.55"
         },
         {
           "isoCountryCode": "VN",
@@ -891,7 +891,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "83.00"
+          "fxRate": "83.50"
         },
         {
           "isoCountryCode": "BE",
@@ -1467,7 +1467,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "2.48"
+          "fxRate": "2.49"
         },
         {
           "isoCountryCode": "SN",
@@ -2248,7 +2248,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -2482,7 +2482,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "4196.70"
+          "fxRate": "4208.61"
         },
         {
           "isoCountryCode": "AR",
@@ -3081,7 +3081,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "9.884"
+          "fxRate": "9.888"
         },
         {
           "isoCountryCode": "SN",
@@ -3156,7 +3156,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "89.14",
+          "fxRate": "89.11",
           "senderCurrencyFlatFee": "1.90",
           "feeSchedule": {
             "type": "standard",
@@ -3872,7 +3872,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -4093,7 +4093,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "285.14"
+          "fxRate": "285.95"
         },
         {
           "isoCountryCode": "AR",
@@ -4296,7 +4296,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "9.764"
+          "fxRate": "9.709"
         },
         {
           "isoCountryCode": "EG",
@@ -4740,7 +4740,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "6.06"
+          "fxRate": "6.05"
         },
         {
           "isoCountryCode": "TG",
@@ -4879,7 +4879,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "1116.334",
+          "fxRate": "1119.501",
           "senderCurrencyFlatFee": "4.99",
           "feeSchedule": {
             "type": "standard",
@@ -4917,7 +4917,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "87.00"
+          "fxRate": "87.50"
         },
         {
           "isoCountryCode": "BE",
@@ -5493,7 +5493,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "2.616"
+          "fxRate": "2.617"
         },
         {
           "isoCountryCode": "SN",
@@ -5563,7 +5563,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "23.52",
+          "fxRate": "23.51",
           "senderCurrencyFlatFee": "2.99",
           "feeSchedule": {
             "type": "standard",
@@ -6270,7 +6270,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -7076,7 +7076,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -7292,7 +7292,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "73.82",
+          "fxRate": "74.03",
           "senderCurrencyFlatFee": "40.00",
           "feeSchedule": {
             "type": "standard",
@@ -7512,7 +7512,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "2.442"
+          "fxRate": "2.428"
         },
         {
           "isoCountryCode": "EG",
@@ -8072,7 +8072,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "241.34",
+          "fxRate": "242.03",
           "senderCurrencyFlatFee": "15.00",
           "feeSchedule": {
             "type": "standard",
@@ -8292,7 +8292,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "7.983"
+          "fxRate": "7.938"
         },
         {
           "isoCountryCode": "EG",
@@ -9442,7 +9442,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -10248,7 +10248,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -11049,7 +11049,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -11850,7 +11850,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -12661,7 +12661,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -12877,7 +12877,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "4.88",
+          "fxRate": "4.89",
           "senderCurrencyFlatFee": "490.00",
           "feeSchedule": {
             "type": "standard",
@@ -13097,7 +13097,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "0.161"
+          "fxRate": "0.16"
         },
         {
           "isoCountryCode": "EG",
@@ -14242,7 +14242,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -14507,7 +14507,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "137.00"
+          "fxRate": "137.20"
         },
         {
           "isoCountryCode": "BJ",
@@ -15043,7 +15043,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -15854,7 +15854,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -16660,7 +16660,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -17461,7 +17461,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -18267,7 +18267,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -18488,7 +18488,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "168.24",
+          "fxRate": "168.71",
           "senderCurrencyFlatFee": "20.00",
           "feeSchedule": {
             "type": "standard",
@@ -18708,7 +18708,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "5.537"
+          "fxRate": "5.506"
         },
         {
           "isoCountryCode": "EG",
@@ -19268,7 +19268,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "411.414",
+          "fxRate": "412.581",
           "senderCurrencyFlatFee": "9.00",
           "feeSchedule": {
             "type": "standard",
@@ -19488,7 +19488,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "13.283"
+          "fxRate": "13.208"
         },
         {
           "isoCountryCode": "EG",
@@ -20633,7 +20633,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -20854,7 +20854,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "337.54",
+          "fxRate": "338.50",
           "senderCurrencyFlatFee": "10.00",
           "feeSchedule": {
             "type": "standard",
@@ -21074,7 +21074,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "11.165"
+          "fxRate": "11.102"
         },
         {
           "isoCountryCode": "EG",
@@ -22219,7 +22219,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -23030,7 +23030,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -23831,7 +23831,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "4.086"
+          "fxRate": "4.088"
         },
         {
           "isoCountryCode": "SN",
@@ -24052,7 +24052,7 @@
           "countryDisplayName": "Argentina",
           "currency": "ARS",
           "currencyScale": 2,
-          "fxRate": "160.62",
+          "fxRate": "161.08",
           "senderCurrencyFlatFee": "20.00",
           "feeSchedule": {
             "type": "standard",
@@ -24272,7 +24272,7 @@
           "countryDisplayName": "Egypt",
           "currency": "EGP",
           "currencyScale": 2,
-          "fxRate": "5.313"
+          "fxRate": "5.283"
         },
         {
           "isoCountryCode": "EG",
@@ -25434,7 +25434,7 @@
           "countryDisplayName": "Saudi Arabia",
           "currency": "SAR",
           "currencyScale": 2,
-          "fxRate": "1.016"
+          "fxRate": "1.017"
         },
         {
           "isoCountryCode": "SN",
@@ -26078,7 +26078,7 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "26.9235"
+          "fxRate": "26.9272"
         },
         {
           "isoCountryCode": "IN",
