@@ -407,7 +407,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "120.39",
+          "fxRate": "120.83",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -447,7 +447,7 @@
           "countryDisplayName": "Jamaica",
           "currency": "JMD",
           "currencyScale": 2,
-          "fxRate": "208.00"
+          "fxRate": "205.00"
         },
         {
           "isoCountryCode": "JM",
@@ -683,7 +683,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1703.94"
+          "fxRate": "1702.99"
         },
         {
           "isoCountryCode": "ES",
@@ -805,7 +805,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "33882.80"
+          "fxRate": "33942.07"
         },
         {
           "isoCountryCode": "VN",
@@ -1234,7 +1234,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "61.07",
+          "fxRate": "61.22",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -1505,7 +1505,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "863.31"
+          "fxRate": "862.84"
         },
         {
           "isoCountryCode": "ES",
@@ -1703,7 +1703,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -2024,7 +2024,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "141.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -2038,7 +2038,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -2287,7 +2287,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -2824,7 +2824,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "246.60",
+          "fxRate": "247.25",
           "senderCurrencyFlatFee": "0.75",
           "feeSchedule": {
             "type": "standard",
@@ -3115,7 +3115,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "3486.15"
+          "fxRate": "3484.22"
         },
         {
           "isoCountryCode": "ES",
@@ -3323,7 +3323,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -3644,7 +3644,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -3658,7 +3658,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -3907,7 +3907,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -4410,7 +4410,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "23.00",
+          "fxRate": "22.59",
           "senderCurrencyFlatFee": "4.99",
           "feeSchedule": {
             "type": "standard",
@@ -4700,7 +4700,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "230.03"
+          "fxRate": "229.90"
         },
         {
           "isoCountryCode": "ES",
@@ -5248,7 +5248,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "65.41",
+          "fxRate": "65.33",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -5519,7 +5519,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "921.06"
+          "fxRate": "920.55"
         },
         {
           "isoCountryCode": "ES",
@@ -5708,7 +5708,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -6034,7 +6034,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -6048,7 +6048,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -6297,7 +6297,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -6510,7 +6510,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -6836,7 +6836,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -6850,7 +6850,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -7099,7 +7099,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -7614,7 +7614,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "5.71"
+          "fxRate": "5.69"
         },
         {
           "isoCountryCode": "HN",
@@ -7894,7 +7894,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "58.21"
+          "fxRate": "58.18"
         },
         {
           "isoCountryCode": "ES",
@@ -8674,7 +8674,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "190.03"
+          "fxRate": "189.93"
         },
         {
           "isoCountryCode": "ES",
@@ -8872,7 +8872,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -9198,7 +9198,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -9212,7 +9212,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -9461,7 +9461,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -9674,7 +9674,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -10000,7 +10000,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -10014,7 +10014,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -10263,7 +10263,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -10476,7 +10476,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -10797,7 +10797,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -10811,7 +10811,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -11060,7 +11060,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -11278,7 +11278,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -11594,7 +11594,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -11608,7 +11608,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -11857,7 +11857,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -12075,7 +12075,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -12401,7 +12401,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -12415,7 +12415,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -12664,7 +12664,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -13459,7 +13459,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "3.849"
+          "fxRate": "3.847"
         },
         {
           "isoCountryCode": "ES",
@@ -13657,7 +13657,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -13978,7 +13978,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -13992,7 +13992,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -14058,7 +14058,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "139.85"
+          "fxRate": "139.95"
         },
         {
           "isoCountryCode": "LB",
@@ -14241,7 +14241,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -14459,7 +14459,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.25"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -14775,7 +14775,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -14789,7 +14789,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -15038,7 +15038,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -15256,7 +15256,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -15582,7 +15582,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -15596,7 +15596,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -15845,7 +15845,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -16058,7 +16058,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -16384,7 +16384,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -16398,7 +16398,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -16647,7 +16647,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -16860,7 +16860,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -17181,7 +17181,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -17195,7 +17195,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -17444,7 +17444,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -17662,7 +17662,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -17983,7 +17983,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -17997,7 +17997,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -18246,7 +18246,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -19046,7 +19046,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "132.238"
+          "fxRate": "132.165"
         },
         {
           "isoCountryCode": "ES",
@@ -19826,7 +19826,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "319.21"
+          "fxRate": "319.03"
         },
         {
           "isoCountryCode": "ES",
@@ -20024,7 +20024,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -20345,7 +20345,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -20359,7 +20359,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -20608,7 +20608,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -21408,7 +21408,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "265.40"
+          "fxRate": "265.26"
         },
         {
           "isoCountryCode": "ES",
@@ -21429,7 +21429,7 @@
           "countryDisplayName": "Tanzania",
           "currency": "TZS",
           "currencyScale": 2,
-          "fxRate": "532.96"
+          "fxRate": "536.87"
         },
         {
           "isoCountryCode": "TH",
@@ -21606,7 +21606,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -21927,7 +21927,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -21941,7 +21941,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -22190,7 +22190,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -22408,7 +22408,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -22734,7 +22734,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -22748,7 +22748,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -22997,7 +22997,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -23210,7 +23210,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "135.00"
+          "fxRate": "136.00"
         },
         {
           "isoCountryCode": "BJ",
@@ -23531,7 +23531,7 @@
           "countryDisplayName": "Haiti",
           "currency": "HTG",
           "currencyScale": 0,
-          "fxRate": "142.00"
+          "fxRate": "140.00"
         },
         {
           "isoCountryCode": "HN",
@@ -23545,7 +23545,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "100.47",
+          "fxRate": "100.68",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -23794,7 +23794,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1420.23"
+          "fxRate": "1419.45"
         },
         {
           "isoCountryCode": "LK",
@@ -24594,7 +24594,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "126.473"
+          "fxRate": "126.403"
         },
         {
           "isoCountryCode": "ES",
@@ -25133,7 +25133,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "4986.47"
+          "fxRate": "4922.73"
         },
         {
           "isoCountryCode": "IE",
@@ -25385,7 +25385,7 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "357.15"
+          "fxRate": "356.95"
         },
         {
           "isoCountryCode": "ES",
@@ -25590,7 +25590,7 @@
           "countryDisplayName": "Bangladesh",
           "currency": "BDT",
           "currencyScale": 2,
-          "fxRate": "124.50"
+          "fxRate": "125.00"
         },
         {
           "isoCountryCode": "BE",
@@ -25994,7 +25994,7 @@
           "countryDisplayName": "Honduras",
           "currency": "HNL",
           "currencyScale": 2,
-          "fxRate": "26.9137"
+          "fxRate": "26.9144"
         },
         {
           "isoCountryCode": "IN",
@@ -26380,14 +26380,14 @@
           "countryDisplayName": "South Korea",
           "currency": "KRW",
           "currencyScale": 0,
-          "fxRate": "1311.63"
+          "fxRate": "1310.90"
         },
         {
           "isoCountryCode": "ES",
           "countryDisplayName": "Spain",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.917"
+          "fxRate": "0.905"
         },
         {
           "isoCountryCode": "LK",
