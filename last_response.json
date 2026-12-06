@@ -805,7 +805,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "33942.07"
+          "fxRate": "33909.93"
         },
         {
           "isoCountryCode": "VN",
@@ -7698,7 +7698,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "5.61"
+          "fxRate": "5.60"
         },
         {
           "isoCountryCode": "LB",
@@ -7782,7 +7782,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "6.55"
+          "fxRate": "6.52"
         },
         {
           "isoCountryCode": "NL",
@@ -8695,7 +8695,7 @@
           "countryDisplayName": "Tanzania",
           "currency": "TZS",
           "currencyScale": 2,
-          "fxRate": "384.65"
+          "fxRate": "384.40"
         },
         {
           "isoCountryCode": "TH",
@@ -20929,7 +20929,7 @@
           "countryDisplayName": "Colombia",
           "currency": "COP",
           "currencyScale": 0,
-          "fxRate": "691.33"
+          "fxRate": "690.13"
         },
         {
           "isoCountryCode": "KM",
@@ -24115,7 +24115,7 @@
           "countryDisplayName": "Colombia",
           "currency": "COP",
           "currencyScale": 0,
-          "fxRate": "329.66"
+          "fxRate": "328.87"
         },
         {
           "isoCountryCode": "KM",
@@ -24482,7 +24482,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "14.23"
+          "fxRate": "14.16"
         },
         {
           "isoCountryCode": "NL",
@@ -24615,7 +24615,7 @@
           "countryDisplayName": "Tanzania",
           "currency": "TZS",
           "currencyScale": 2,
-          "fxRate": "256.46"
+          "fxRate": "255.83"
         },
         {
           "isoCountryCode": "TH",
@@ -25086,7 +25086,7 @@
           "countryDisplayName": "Guatemala",
           "currency": "GTQ",
           "currencyScale": 2,
-          "fxRate": "2.07"
+          "fxRate": "2.06"
         },
         {
           "isoCountryCode": "GN",
@@ -25597,7 +25597,7 @@
           "countryDisplayName": "Belgium",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.917"
+          "fxRate": "0.916"
         },
         {
           "isoCountryCode": "BJ",
@@ -25870,7 +25870,7 @@
           "countryDisplayName": "France",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.917"
+          "fxRate": "0.916"
         },
         {
           "isoCountryCode": "GA",
@@ -25912,7 +25912,7 @@
           "countryDisplayName": "Germany",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.917"
+          "fxRate": "0.916"
         },
         {
           "isoCountryCode": "GH",
@@ -25926,7 +25926,7 @@
           "countryDisplayName": "Greece",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.917"
+          "fxRate": "0.916"
         },
         {
           "isoCountryCode": "GT",
@@ -26025,14 +26025,14 @@
           "countryDisplayName": "Ireland",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.917"
+          "fxRate": "0.916"
         },
         {
           "isoCountryCode": "IT",
           "countryDisplayName": "Italy",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.917"
+          "fxRate": "0.916"
         },
         {
           "isoCountryCode": "CI",
@@ -26220,7 +26220,7 @@
           "countryDisplayName": "Mayotte",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.917"
+          "fxRate": "0.916"
         },
         {
           "isoCountryCode": "MX",
@@ -26268,7 +26268,7 @@
           "countryDisplayName": "Netherlands",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.917"
+          "fxRate": "0.916"
         },
         {
           "isoCountryCode": "NI",
@@ -26317,7 +26317,7 @@
           "countryDisplayName": "Portugal",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.917"
+          "fxRate": "0.916"
         },
         {
           "isoCountryCode": "RW",
@@ -26331,7 +26331,7 @@
           "countryDisplayName": "R\u00e9union",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.917"
+          "fxRate": "0.916"
         },
         {
           "isoCountryCode": "SA",
