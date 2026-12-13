@@ -139,26 +139,50 @@ def fetch_wise_quotes(now):
     return rows
 
 
-def update_wise_mid():
-    query = urllib.parse.urlencode({"source": "USD", "target": "EUR",
-                                    "length": WINDOW_DAYS + 15, "resolution": "daily",
-                                    "unit": "day"})
-    data = get_json(f"{WISE_HISTORY_URL}?{query}", WISE_HEADERS)
-    save_raw("wise_history.json", data)
+# Different ways of asking Wise for past rates; the first one that works is used.
+WISE_HISTORY_QUERIES = [
+    {"length": 2, "unit": "month", "resolution": "daily"},
+    {"length": 60, "unit": "day", "resolution": "daily"},
+    {"length": 30, "unit": "day", "resolution": "hourly"},
+]
+
+
+def update_wise_mid(today_rate=None):
+    """Keep wise_mid.csv up to date. Today's rate from the quote is always added,
+    so the chart works even if Wise's history request is rejected."""
     points = {}
     if MID_CSV.exists():
         with open(MID_CSV, newline="") as f:
             points = {r["date"]: float(r["rate"]) for r in csv.DictReader(f)}
-    found = 0
-    for p in data if isinstance(data, list) else []:
-        t, v = p.get("time"), num(p.get("value"))
-        if t is None or v is None:
+
+    problems = []
+    for params in WISE_HISTORY_QUERIES:
+        query = urllib.parse.urlencode({"source": "USD", "target": "EUR", **params})
+        try:
+            data = get_json(f"{WISE_HISTORY_URL}?{query}", WISE_HEADERS)
+        except Exception as e:
+            problems.append(f"{params}: {e}")
             continue
-        day = datetime.fromtimestamp(float(t) / 1000, timezone.utc).date().isoformat()
-        points[day] = v
-        found += 1
-    if not found:
-        raise ValueError("Wise history returned no points")
+        found = 0
+        for p in data if isinstance(data, list) else []:
+            t, v = p.get("time"), num(p.get("value"))
+            if t is None or v is None:
+                continue
+            day = datetime.fromtimestamp(float(t) / 1000, timezone.utc).date().isoformat()
+            points[day] = v
+            found += 1
+        if found:
+            save_raw("wise_history.json", data)
+            print(f"Wise history: {found} points using {params}")
+            break
+        problems.append(f"{params}: no points")
+    else:
+        print("Wise history unavailable (using today's rate only): " + "; ".join(problems))
+
+    if today_rate:
+        points[datetime.now(timezone.utc).date().isoformat()] = today_rate
+    if not points:
+        return
     with open(MID_CSV, "w", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(["date", "rate"])
@@ -294,15 +318,17 @@ def main():
         print(f"Taptap {r['send_currency']} ({r['send_country']}) -> BDT: {r['rate']}")
 
     errors = []
+    today_rate = None
     try:
         quotes = fetch_wise_quotes(now)
         append_csv(QUOTES_CSV, QUOTE_FIELDS, quotes)
+        today_rate = quotes[0]["wise_rate"]
         for q in quotes:
             print(f"Wise {q['amount_usd']} USD: fee {q['fee_usd']} USD -> {q['eur_received']} EUR")
     except Exception as e:
         errors.append(f"Wise quote failed: {e}")
     try:
-        update_wise_mid()
+        update_wise_mid(today_rate)
     except Exception as e:
         errors.append(f"Wise history failed: {e}")
 
