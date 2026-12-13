@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remittance Rate Tracker</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3.0.0/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
+<style>
+  :root {
+    --bg: #f6f7f5; --card: #ffffff; --text: #1c1f1d; --muted: #66706a; --line: #e2e6e3;
+    --a: #1f7a4d; --b: #c2662d; --c: #3b6fb6; --good: #1f7a4d; --bad: #b3402e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121513; --card: #1b1f1c; --text: #e8ece9; --muted: #98a29c; --line: #2c322e;
+            --a: #5cc58f; --b: #f0a06a; --c: #7fa8e8; --good: #5cc58f; --bad: #f07f6a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; font-size: 13px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+          padding: 16px; margin-bottom: 16px; }
+  h2 { font-size: 15px; margin: 0 0 10px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 16px; align-items: end; margin-bottom: 14px; }
+  label { font-size: 12px; color: var(--muted); display: block; margin-bottom: 4px; }
+  input[type=number] { font: inherit; font-size: 18px; padding: 8px 10px; width: 150px;
+          border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--text); }
+  input.small { width: 80px; font-size: 15px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .route { border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+  .route .k { font-size: 12px; color: var(--muted); }
+  .route .v { font-size: 22px; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .route .d { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .verdict { margin-top: 12px; font-weight: 600; }
+  .verdict.good { color: var(--good); } .verdict.bad { color: var(--bad); }
+  .charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 16px; }
+  .charts .card { margin: 0; }
+  .chartbox { position: relative; height: 240px; }
+  .note { font-size: 12px; color: var(--muted); margin-top: 8px; }
+  .err { color: var(--bad); }
+  @media (max-width: 480px) { .charts { grid-template-columns: 1fr; } input[type=number] { width: 120px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Remittance rate tracker</h1>
+  <p class="sub" id="updated">Loading…</p>
+
+  <section class="card">
+    <h2>Calculator</h2>
+    <div class="controls">
+      <div><label for="amount">You have (USD)</label><input id="amount" type="number" min="1" step="1" value="1000"></div>
+      <div><label for="incentive">Incentive (%)</label><input id="incentive" class="small" type="number" min="0" step="0.1" value="2.5"></div>
+    </div>
+    <div class="grid">
+      <div class="route"><div class="k">Wise fee</div><div class="v" id="fee">–</div><div class="d" id="feeD"></div></div>
+      <div class="route"><div class="k">EUR after Wise conversion</div><div class="v" id="eur">–</div><div class="d" id="eurD"></div></div>
+      <div class="route"><div class="k">BDT via EUR (Wise → Taptap)</div><div class="v" id="via">–</div><div class="d" id="viaD"></div></div>
+      <div class="route"><div class="k">BDT direct (Taptap USD)</div><div class="v" id="direct">–</div><div class="d" id="directD"></div></div>
+    </div>
+    <div class="verdict" id="verdict"></div>
+    <p class="note">Uses the latest recorded rates. Assumes no Taptap Send fee and that the incentive applies to both routes. Wise fee is for converting money already in your Wise USD balance.</p>
+  </section>
+
+  <div class="charts">
+    <section class="card"><h2>USD → BDT (Taptap, from US)</h2><div class="chartbox"><canvas id="c1"></canvas></div></section>
+    <section class="card"><h2>EUR → BDT (Taptap, from Germany)</h2><div class="chartbox"><canvas id="c2"></canvas></div></section>
+    <section class="card"><h2>USD → EUR (Wise)</h2><div class="chartbox"><canvas id="c3"></canvas></div>
+      <p class="note" id="c3note"></p></section>
+    <section class="card"><h2>BDT you get per 1 USD</h2><div class="chartbox"><canvas id="c4"></canvas></div>
+      <p class="note">Both routes include the incentive above, for the amount in the calculator.</p></section>
+  </div>
+</main>
+
+<script>
+const WINDOW_DAYS = 45;
+const $ = id => document.getElementById(id);
+const fmt = (n, d = 2) => n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+async function loadCSV(path) {
+  try {
+    const r = await fetch(path + "?t=" + Date.now());
+    if (!r.ok) return [];
+    const [head, ...lines] = (await r.text()).trim().split(/\r?\n/);
+    const keys = head.split(",");
+    return lines.filter(Boolean).map(l => {
+      const v = l.split(",");
+      return Object.fromEntries(keys.map((k, i) => [k, v[i]]));
+    });
+  } catch { return []; }
+}
+
+function atOrBefore(series, t) {          // series: sorted [{t, ...}]
+  if (!series.length) return null;
+  let best = series[0];
+  for (const p of series) { if (p.t <= t) best = p; else break; }
+  return best;
+}
+
+function feeFor(points, amount) {          // points: sorted [[amount, fee]]
+  if (points.length === 1) return points[0][1] * amount / points[0][0];
+  for (let i = 0; i < points.length - 1; i++) {
+    const [a1, f1] = points[i], [a2, f2] = points[i + 1];
+    if (amount <= a2 || i === points.length - 2) return f1 + (f2 - f1) * (amount - a1) / (a2 - a1);
+  }
+}
+
+let D = null, charts = [];
+
+async function init() {
+  const [rates, mid, quotes] = await Promise.all(
+    ["rates.csv", "wise_mid.csv", "wise_quotes.csv"].map(loadCSV));
+  const pick = (c, k) => rates.filter(r => r.send_currency === c && r.send_country === k)
+    .map(r => ({ t: new Date(r.timestamp_utc), v: +r.rate })).sort((a, b) => a.t - b.t);
+  const grouped = {};
+  for (const q of quotes) (grouped[q.timestamp_utc] ||= []).push(q);
+  D = {
+    usd: pick("USD", "US"),
+    eur: pick("EUR", "DE"),
+    mid: mid.map(r => ({ t: new Date(r.date + "T12:00:00Z"), v: +r.rate })).sort((a, b) => a.t - b.t),
+    quotes: Object.entries(grouped).map(([t, qs]) => ({
+      t: new Date(t),
+      pts: qs.map(q => [+q.amount_usd, +q.fee_usd]).sort((a, b) => a[0] - b[0]),
+      rate: +qs[0].wise_rate,
+    })).sort((a, b) => a.t - b.t),
+  };
+  const last = D.usd.at(-1);
+  $("updated").textContent = last
+    ? `Last update ${last.t.toLocaleString()} · charts show the last ${WINDOW_DAYS} days`
+    : "No data yet";
+  if (!D.quotes.length) $("updated").innerHTML += ' · <span class="err">No Wise data yet</span>';
+  render();
+}
+
+function render() {
+  const amount = Math.max(+$("amount").value || 0, 0);
+  const boost = 1 + (+$("incentive").value || 0) / 100;
+  const cutoff = new Date(Date.now() - WINDOW_DAYS * 864e5);
+  const recent = s => s.filter(p => p.t >= cutoff);
+
+  // Calculator
+  const usd = D.usd.at(-1), eur = D.eur.at(-1), q = D.quotes.at(-1);
+  if (usd) {
+    const direct = amount * usd.v * boost;
+    $("direct").textContent = fmt(direct, 0) + " ৳";
+    $("directD").textContent = `${fmt(usd.v)} × ${amount} USD` + (boost > 1 ? ` + incentive` : "");
+    if (q && eur && amount > 0) {
+      const fee = Math.min(feeFor(q.pts, amount), amount);
+      const eurOut = (amount - fee) * q.rate;
+      const via = eurOut * eur.v * boost;
+      $("fee").textContent = fmt(fee) + " USD";
+      $("feeD").textContent = fmt(fee / amount * 100) + "% of amount";
+      $("eur").textContent = fmt(eurOut) + " €";
+      $("eurD").textContent = `Wise rate ${fmt(q.rate, 4)} (${q.t.toLocaleDateString()})`;
+      $("via").textContent = fmt(via, 0) + " ৳";
+      $("viaD").textContent = `${fmt(eurOut)} € × ${fmt(eur.v)}` + (boost > 1 ? ` + incentive` : "");
+      const diff = via - direct;
+      $("verdict").className = "verdict " + (diff > 0 ? "good" : "bad");
+      $("verdict").textContent = diff > 0
+        ? `Via EUR gives ${fmt(diff, 0)} ৳ more (${fmt(diff / direct * 100)}%).`
+        : `Direct USD gives ${fmt(-diff, 0)} ৳ more (${fmt(-diff / direct * 100)}%).`;
+    } else {
+      $("verdict").textContent = "Waiting for Wise data to compare routes.";
+    }
+  }
+
+  // Charts
+  const wiseAfterFee = p => {
+    const qq = atOrBefore(D.quotes, p.t);
+    return qq && amount > 0 ? p.v * (1 - Math.min(feeFor(qq.pts, amount), amount) / amount) : null;
+  };
+  const series = (pts, f = p => p.v) => pts.map(p => ({ x: p.t, y: f(p) })).filter(p => p.y != null);
+  const via = recent(D.usd).map(p => {
+    const e = atOrBefore(D.eur, p.t), m = atOrBefore(D.mid, p.t);
+    const w = m && wiseAfterFee({ t: p.t, v: m.v });
+    return { x: p.t, y: e && w ? w * e.v * boost : null };
+  }).filter(p => p.y != null);
+  const pct = `+${+$("incentive").value || 0}% incentive`;
+  const firstQuote = D.quotes[0];
+  $("c3note").textContent = firstQuote
+    ? `"After fee" line is for ${amount} USD. Before ${firstQuote.t.toLocaleDateString()} it uses the earliest recorded fee, so it is an estimate.`
+    : "";
+
+  const defs = [
+    ["c1", [["Taptap rate", series(recent(D.usd)), "--a"], [pct, series(recent(D.usd), p => p.v * boost), "--a", true]]],
+    ["c2", [["Taptap rate", series(recent(D.eur)), "--b"], [pct, series(recent(D.eur), p => p.v * boost), "--b", true]]],
+    ["c3", [["Mid-market", series(recent(D.mid)), "--c"], [`After Wise fee (${amount} USD)`, series(recent(D.mid), wiseAfterFee), "--c", true]]],
+    ["c4", [["Direct USD → BDT", series(recent(D.usd), p => p.v * boost), "--a"], ["Via EUR (Wise → Taptap)", via, "--b"]]],
+  ];
+  charts.forEach(c => c.destroy());
+  charts = defs.map(([id, sets]) => new Chart($(id), {
+    type: "line",
+    data: { datasets: sets.map(([label, data, color, dashed]) => ({
+      label, data, borderColor: css(color), backgroundColor: css(color),
+      borderDash: dashed ? [5, 4] : [], borderWidth: 1.8, pointRadius: 0, tension: 0.15,
+    })) },
+    options: {
+      maintainAspectRatio: false, animation: false,
+      interaction: { mode: "nearest", axis: "x", intersect: false },
+      plugins: { legend: { labels: { color: css("--muted"), boxWidth: 14 } } },
+      scales: {
+        x: { type: "time", min: cutoff, time: { unit: "day", tooltipFormat: "d MMM HH:mm" },
+             ticks: { color: css("--muted"), maxTicksLimit: 8 }, grid: { color: css("--line") } },
+        y: { ticks: { color: css("--muted") }, grid: { color: css("--line") } },
+      },
+    },
+  }));
+}
+
+$("amount").addEventListener("input", render);
+$("incentive").addEventListener("input", render);
+init();
+</script>
+</body>
+</html>

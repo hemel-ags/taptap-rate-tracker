@@ -1,10 +1,19 @@
-# Taptap Send rate tracker
+# Remittance rate tracker
 
-Records Taptap Send's USD→BDT and EUR→BDT rates every 6 hours.
+Every 6 hours this records:
 
-![Rate chart](rates_chart.png)
+- Taptap Send USD→BDT (from the US) and EUR→BDT (from Germany)
+- Wise USD→EUR mid-market rate, and Wise's fee for converting 100, 1,000 and 5,000 USD
 
-- `rates.csv` – full history (open in Google Sheets or Excel)
-- `last_response.json` – the most recent raw response, for debugging
-- Change the schedule in `.github/workflows/track-rates.yml`
-- Change which lines are charted with `CHART_SERIES` in `fetch_rates.py`
+**Interactive page with calculator:** see `index.html` (published with GitHub Pages).
+
+![Rate chart, last 45 days](rates_chart.png)
+
+## Files
+
+- `rates.csv` – Taptap Send history
+- `wise_quotes.csv` – Wise fee quotes
+- `wise_mid.csv` – Wise daily mid-market USD→EUR
+- `raw/` – the latest raw responses, for debugging
+
+Settings (amounts, incentive, chart window) are at the top of `fetch_rates.py`.
