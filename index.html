@@ -69,7 +69,7 @@
     <h2>I already hold EUR</h2>
     <div class="controls">
       <div><label for="eurHeld">EUR in my balance</label><input id="eurHeld" type="number" min="0" step="0.01" value="1000"></div>
-      <div><label for="boughtAt">Rate I converted at (EUR per USD, optional)</label><input id="boughtAt" class="small" style="width:130px" type="number" min="0" step="0.0001" placeholder="e.g. 0.9247"></div>
+      <div><label for="usdSpent">USD I spent to get it (optional)</label><input id="usdSpent" type="number" min="0" step="0.01" placeholder="e.g. 2283.81"></div>
     </div>
     <div class="grid">
       <div class="route"><div class="k">BDT if I send today</div><div class="v" id="heldBdt">–</div><div class="d" id="heldBdtD"></div></div>
@@ -185,7 +185,7 @@ function render() {
   }
 
   // I already hold EUR
-  const held = Math.max(+$("eurHeld").value || 0, 0), boughtAt = +$("boughtAt").value || 0;
+  const held = Math.max(+$("eurHeld").value || 0, 0), usdSpent = +$("usdSpent").value || 0;
   if (eur) {
     const bdt = held * eur.v;
     $("heldBdt").textContent = fmt(bdt, 0) + " ৳";
@@ -196,12 +196,11 @@ function render() {
     const hv = $("heldVerdict");
     hv.className = "verdict";
     hv.textContent = `Today's EUR rate ${fmt(eur.v)} · 45-day high ${fmt(lastBest)} (${fmt((eur.v / lastBest - 1) * 100)}% from the high)`;
-    if (boughtAt > 0 && usd) {
-      const usdSpent = held / boughtAt;
+    if (usdSpent > 0 && usd) {
       const direct = usdSpent * usd.v * boost, diff = bdt * boost - direct;
       $("heldCmpBox").hidden = false;
       $("heldCmp").textContent = fmt(direct, 0) + " ৳";
-      $("heldCmpD").textContent = `${fmt(usdSpent)} USD × ${fmt(usd.v)} + incentive`;
+      $("heldCmpD").textContent = `${fmt(usdSpent)} USD × ${fmt(usd.v)} + incentive · your rate after fee ${fmt(held / usdSpent, 4)}`;
       hv.className = "verdict " + (diff > 0 ? "good" : "bad");
       hv.textContent += diff > 0
         ? ` · Holding EUR is ${fmt(diff, 0)} ৳ ahead of sending USD today.`
@@ -210,7 +209,7 @@ function render() {
       $("heldCmpBox").hidden = true;
     }
   }
-  try { localStorage.setItem("held", JSON.stringify([$("eurHeld").value, $("boughtAt").value])); } catch {}
+  try { localStorage.setItem("held2", JSON.stringify([$("eurHeld").value, $("usdSpent").value])); } catch {}
 
   // Charts
   const wiseAfterFee = p => {
@@ -256,11 +255,11 @@ function render() {
 }
 
 try {
-  const [h, b] = JSON.parse(localStorage.getItem("held") || "[]");
+  const [h, b] = JSON.parse(localStorage.getItem("held2") || "[]");
   if (h) $("eurHeld").value = h;
-  if (b) $("boughtAt").value = b;
+  if (b) $("usdSpent").value = b;
 } catch {}
-["amount", "incentive", "eurHeld", "boughtAt"].forEach(id => $(id).addEventListener("input", render));
+["amount", "incentive", "eurHeld", "usdSpent"].forEach(id => $(id).addEventListener("input", render));
 init();
 </script>
 </body>
