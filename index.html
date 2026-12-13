@@ -65,6 +65,21 @@
     <p class="note">Uses the latest recorded rates. Assumes no Taptap Send fee and that the incentive applies to both routes. Wise fee is for converting money already in your Wise USD balance.</p>
   </section>
 
+  <section class="card">
+    <h2>I already hold EUR</h2>
+    <div class="controls">
+      <div><label for="eurHeld">EUR in my balance</label><input id="eurHeld" type="number" min="0" step="0.01" value="1000"></div>
+      <div><label for="boughtAt">Rate I converted at (EUR per USD, optional)</label><input id="boughtAt" class="small" style="width:130px" type="number" min="0" step="0.0001" placeholder="e.g. 0.9247"></div>
+    </div>
+    <div class="grid">
+      <div class="route"><div class="k">BDT if I send today</div><div class="v" id="heldBdt">–</div><div class="d" id="heldBdtD"></div></div>
+      <div class="route"><div class="k">With incentive</div><div class="v" id="heldInc">–</div><div class="d" id="heldIncD"></div></div>
+      <div class="route" id="heldCmpBox" hidden><div class="k">If I had sent the USD directly today</div><div class="v" id="heldCmp">–</div><div class="d" id="heldCmpD"></div></div>
+    </div>
+    <div class="verdict" id="heldVerdict"></div>
+    <p class="note">Uses today's Taptap EUR→BDT rate (from Germany) and the incentive set above. Your numbers are remembered in this browser.</p>
+  </section>
+
   <div class="charts">
     <section class="card"><h2>USD → BDT (Taptap, from US)</h2><div class="chartbox"><canvas id="c1"></canvas></div></section>
     <section class="card"><h2>EUR → BDT (Taptap, from Germany)</h2><div class="chartbox"><canvas id="c2"></canvas></div></section>
@@ -137,6 +152,7 @@ async function init() {
 }
 
 function render() {
+  if (!D) return;
   const amount = Math.max(+$("amount").value || 0, 0);
   const boost = 1 + (+$("incentive").value || 0) / 100;
   const cutoff = new Date(Date.now() - WINDOW_DAYS * 864e5);
@@ -167,6 +183,34 @@ function render() {
       $("verdict").textContent = "Waiting for Wise data to compare routes.";
     }
   }
+
+  // I already hold EUR
+  const held = Math.max(+$("eurHeld").value || 0, 0), boughtAt = +$("boughtAt").value || 0;
+  if (eur) {
+    const bdt = held * eur.v;
+    $("heldBdt").textContent = fmt(bdt, 0) + " ৳";
+    $("heldBdtD").textContent = `${fmt(held)} € × ${fmt(eur.v)}`;
+    $("heldInc").textContent = fmt(bdt * boost, 0) + " ৳";
+    $("heldIncD").textContent = `+${+$("incentive").value || 0}% added by the bank`;
+    const lastBest = Math.max(...recent(D.eur).map(p => p.v));
+    const hv = $("heldVerdict");
+    hv.className = "verdict";
+    hv.textContent = `Today's EUR rate ${fmt(eur.v)} · 45-day high ${fmt(lastBest)} (${fmt((eur.v / lastBest - 1) * 100)}% from the high)`;
+    if (boughtAt > 0 && usd) {
+      const usdSpent = held / boughtAt;
+      const direct = usdSpent * usd.v * boost, diff = bdt * boost - direct;
+      $("heldCmpBox").hidden = false;
+      $("heldCmp").textContent = fmt(direct, 0) + " ৳";
+      $("heldCmpD").textContent = `${fmt(usdSpent)} USD × ${fmt(usd.v)} + incentive`;
+      hv.className = "verdict " + (diff > 0 ? "good" : "bad");
+      hv.textContent += diff > 0
+        ? ` · Holding EUR is ${fmt(diff, 0)} ৳ ahead of sending USD today.`
+        : ` · Holding EUR is ${fmt(-diff, 0)} ৳ behind sending USD today.`;
+    } else {
+      $("heldCmpBox").hidden = true;
+    }
+  }
+  try { localStorage.setItem("held", JSON.stringify([$("eurHeld").value, $("boughtAt").value])); } catch {}
 
   // Charts
   const wiseAfterFee = p => {
@@ -211,8 +255,12 @@ function render() {
   }));
 }
 
-$("amount").addEventListener("input", render);
-$("incentive").addEventListener("input", render);
+try {
+  const [h, b] = JSON.parse(localStorage.getItem("held") || "[]");
+  if (h) $("eurHeld").value = h;
+  if (b) $("boughtAt").value = b;
+} catch {}
+["amount", "incentive", "eurHeld", "boughtAt"].forEach(id => $(id).addEventListener("input", render));
 init();
 </script>
 </body>
