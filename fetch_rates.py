@@ -9,6 +9,7 @@ Each run:
 """
 import csv
 import json
+import os
 import sys
 import urllib.parse
 import urllib.request
@@ -47,6 +48,16 @@ WISE_PAY_OUT = "BALANCE"
 WINDOW_DAYS = 45
 INCENTIVE = 0.025        # Bangladesh government remittance incentive
 REF_AMOUNT = 1000        # USD amount used for the "after Wise fee" lines
+
+# --- Alerts ----------------------------------------------------------------
+# Open a GitHub issue (GitHub then emails you) when a rate beats its highest
+# rate of the previous ALERT_DAYS days:
+#   - Taptap Send EUR->BDT (from Germany)
+#   - Wise USD->EUR
+ALERT_DAYS = 7
+ALERT_EUR_AMOUNT = 1000  # example amount in the Taptap email
+ALERT_USD_AMOUNT = 1000  # example amount in the Wise email
+PAGE_URL = "https://hemel-ags.github.io/taptap-rate-tracker/"
 # ---------------------------------------------------------------------------
 
 HERE = Path(__file__).parent
@@ -303,6 +314,72 @@ def plot():
     plt.close(fig)
 
 
+def new_high(series):
+    """series: sorted [(time, rate)]. Returns (latest, previous high) if the latest
+    rate beats every rate of the previous ALERT_DAYS days, else None."""
+    if len(series) < 2:
+        return None
+    latest_t, latest = series[-1]
+    since = latest_t - timedelta(days=ALERT_DAYS)
+    previous = [v for t, v in series[:-1] if t >= since]
+    if previous and latest > max(previous):
+        return latest, max(previous)
+    return None
+
+
+def wise_rate_series():
+    rows = {}
+    if QUOTES_CSV.exists():
+        with open(QUOTES_CSV, newline="") as f:
+            for r in csv.DictReader(f):
+                rows.setdefault(r["timestamp_utc"], []).append(r)
+    series = []
+    for t, qs in rows.items():
+        q = min(qs, key=lambda r: abs(float(r["amount_usd"]) - ALERT_USD_AMOUNT))
+        series.append((datetime.fromisoformat(t), float(q["wise_rate"]),
+                       [(float(r["amount_usd"]), float(r["fee_usd"])) for r in qs]))
+    return sorted(series)
+
+
+def check_alerts():
+    """Write one message file per alert into ALERT_DIR."""
+    alert_dir = os.environ.get("ALERT_DIR")
+    if not alert_dir:
+        return
+    Path(alert_dir).mkdir(parents=True, exist_ok=True)
+    taptap, _, _ = load_data()
+    footer = f"Check the calculator: {PAGE_URL}\n\n_You can close this issue once you've seen it._\n"
+
+    hit = new_high(taptap.get(("EUR", "DE"), []))
+    if hit:
+        rate, old = hit
+        n = ALERT_EUR_AMOUNT
+        (Path(alert_dir) / "taptap_eur.md").write_text(
+            f"Taptap EUR→BDT hit a new {ALERT_DAYS}-day high: {rate:.2f}\n\n"
+            f"Taptap Send EUR→BDT (from Germany) is now **{rate:.2f}**, "
+            f"above the previous {ALERT_DAYS}-day high of {old:.2f}.\n\n"
+            f"- {n} EUR → {n * rate:,.0f} BDT\n"
+            f"- With {INCENTIVE * 100:g}% incentive → {n * rate * (1 + INCENTIVE):,.0f} BDT\n\n" + footer)
+        print(f"ALERT: Taptap EUR new {ALERT_DAYS}-day high {rate} (previous {old})")
+    else:
+        print(f"No Taptap EUR alert this run.")
+
+    wise = wise_rate_series()
+    hit = new_high([(t, v) for t, v, _ in wise])
+    if hit:
+        rate, old = hit
+        n = ALERT_USD_AMOUNT
+        fee = fee_for(wise[-1][2], n)
+        (Path(alert_dir) / "wise_usd_eur.md").write_text(
+            f"Wise USD→EUR hit a new {ALERT_DAYS}-day high: {rate:.4f}\n\n"
+            f"Wise USD→EUR is now **{rate:.4f}**, above the previous "
+            f"{ALERT_DAYS}-day high of {old:.4f}. A good moment to convert USD to EUR.\n\n"
+            f"- {n} USD → fee {fee:.2f} USD → {(n - fee) * rate:,.2f} EUR\n\n" + footer)
+        print(f"ALERT: Wise USD->EUR new {ALERT_DAYS}-day high {rate} (previous {old})")
+    else:
+        print(f"No Wise alert this run.")
+
+
 def main():
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     try:
@@ -333,6 +410,7 @@ def main():
         errors.append(f"Wise history failed: {e}")
 
     plot()
+    check_alerts()
     if errors:
         # Taptap data is still saved and committed; the red run tells you Wise needs a look.
         sys.exit("\n".join(errors) + "\nSee the files in raw/ for what Wise returned.")
