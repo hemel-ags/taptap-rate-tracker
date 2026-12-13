@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write              # lets the workflow open alert issues
 
 jobs:
   track:
@@ -18,6 +19,8 @@ jobs:
           python-version: "3.12"
       - run: pip install matplotlib
       - run: python fetch_rates.py
+        env:
+          ALERT_DIR: ${{ runner.temp }}/alerts
       - name: Commit new data
         if: always()   # save Taptap data even if the Wise part failed
         run: |
@@ -26,3 +29,14 @@ jobs:
           git add -A
           git diff --staged --quiet || git commit -m "Rates $(date -u +'%Y-%m-%d %H:%M')"
           git push
+      - name: Send alert
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALERT_DIR: ${{ runner.temp }}/alerts
+        run: |
+          for f in "$ALERT_DIR"/*.md; do
+            [ -f "$f" ] || continue
+            gh issue create --repo "$GITHUB_REPOSITORY" \
+              --title "$(head -n 1 "$f")" --body-file "$f"
+          done
