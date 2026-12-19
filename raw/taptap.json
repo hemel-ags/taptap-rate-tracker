@@ -419,7 +419,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "118.04",
+          "fxRate": "118.00",
           "senderCurrencyFlatFee": "0.99",
           "feeSchedule": {
             "type": "standard",
@@ -840,7 +840,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1400.00",
+          "fxRate": "1350.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -852,7 +852,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "33106.72"
+          "fxRate": "33155.64"
         },
         {
           "isoCountryCode": "VN",
@@ -887,7 +887,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "178.00",
+          "fxRate": "179.00",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -1288,7 +1288,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "60.00",
+          "fxRate": "59.65",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -1734,7 +1734,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -2125,7 +2125,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -2546,7 +2546,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -2558,7 +2558,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -3453,7 +3453,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -3844,7 +3844,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -4265,7 +4265,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -4277,7 +4277,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -5421,7 +5421,12 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.03"
+          "fxRate": "98.03",
+          "senderCurrencyFlatFee": "1.99",
+          "feeSchedule": {
+            "type": "standard",
+            "flatFee": "1.99"
+          }
         },
         {
           "isoCountryCode": "ID",
@@ -5589,7 +5594,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "68.00"
+          "fxRate": "68.15"
         },
         {
           "isoCountryCode": "PL",
@@ -5764,7 +5769,12 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "996.96"
+          "fxRate": "997.28",
+          "senderCurrencyFlatFee": "1.99",
+          "feeSchedule": {
+            "type": "standard",
+            "flatFee": "1.99"
+          }
         },
         {
           "isoCountryCode": "VN",
@@ -6214,7 +6224,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "64.07",
+          "fxRate": "64.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -7054,7 +7064,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -7475,7 +7485,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -7487,7 +7497,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -7918,7 +7928,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -8339,7 +8349,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -8351,7 +8361,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -10421,7 +10431,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -10842,7 +10852,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -10854,7 +10864,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -11285,7 +11295,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -11706,7 +11716,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -11718,7 +11728,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -11753,7 +11763,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -12144,7 +12154,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -12565,7 +12575,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -12577,7 +12587,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -12612,7 +12622,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -12998,7 +13008,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -13419,7 +13429,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -13431,7 +13441,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -13466,7 +13476,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -13862,7 +13872,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -14283,7 +14293,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -14295,7 +14305,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -15152,7 +15162,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -15543,7 +15553,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -15609,7 +15619,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "137.82"
+          "fxRate": "138.72"
         },
         {
           "isoCountryCode": "LB",
@@ -15964,7 +15974,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -15976,7 +15986,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -16011,7 +16021,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -16397,7 +16407,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -16818,7 +16828,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -16830,7 +16840,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -17159,7 +17169,12 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.03"
+          "fxRate": "98.03",
+          "senderCurrencyFlatFee": "1.99",
+          "feeSchedule": {
+            "type": "standard",
+            "flatFee": "1.99"
+          }
         },
         {
           "isoCountryCode": "ID",
@@ -17327,7 +17342,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "68.00"
+          "fxRate": "68.15"
         },
         {
           "isoCountryCode": "PL",
@@ -17502,7 +17517,12 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "996.96"
+          "fxRate": "997.28",
+          "senderCurrencyFlatFee": "1.99",
+          "feeSchedule": {
+            "type": "standard",
+            "flatFee": "1.99"
+          }
         },
         {
           "isoCountryCode": "VN",
@@ -17838,7 +17858,12 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.03"
+          "fxRate": "98.03",
+          "senderCurrencyFlatFee": "1.99",
+          "feeSchedule": {
+            "type": "standard",
+            "flatFee": "1.99"
+          }
         },
         {
           "isoCountryCode": "ID",
@@ -18006,7 +18031,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "68.00"
+          "fxRate": "68.15"
         },
         {
           "isoCountryCode": "PL",
@@ -18181,7 +18206,12 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "996.96"
+          "fxRate": "997.28",
+          "senderCurrencyFlatFee": "1.99",
+          "feeSchedule": {
+            "type": "standard",
+            "flatFee": "1.99"
+          }
         },
         {
           "isoCountryCode": "VN",
@@ -18614,7 +18644,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -19035,7 +19065,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -19047,7 +19077,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -19473,7 +19503,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -19894,7 +19924,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -19906,7 +19936,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -19941,7 +19971,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -20332,7 +20362,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -20753,7 +20783,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -20765,7 +20795,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -20800,7 +20830,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -21191,7 +21221,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -21612,7 +21642,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -21624,7 +21654,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -23289,7 +23319,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -23675,7 +23705,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -24096,7 +24126,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -24108,7 +24138,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -24951,7 +24981,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -25342,7 +25372,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -25763,7 +25793,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -25775,7 +25805,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -25810,7 +25840,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -26201,7 +26231,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -26622,7 +26652,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -26634,7 +26664,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -26963,7 +26993,12 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.03"
+          "fxRate": "98.03",
+          "senderCurrencyFlatFee": "1.99",
+          "feeSchedule": {
+            "type": "standard",
+            "flatFee": "1.99"
+          }
         },
         {
           "isoCountryCode": "ID",
@@ -27131,7 +27166,7 @@
           "countryDisplayName": "Philippines",
           "currency": "PHP",
           "currencyScale": 2,
-          "fxRate": "68.00"
+          "fxRate": "68.15"
         },
         {
           "isoCountryCode": "PL",
@@ -27306,7 +27341,12 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "996.96"
+          "fxRate": "997.28",
+          "senderCurrencyFlatFee": "1.99",
+          "feeSchedule": {
+            "type": "standard",
+            "flatFee": "1.99"
+          }
         },
         {
           "isoCountryCode": "VN",
@@ -27348,7 +27388,7 @@
           "countryDisplayName": "Pakistan",
           "currency": "PKR",
           "currencyScale": 2,
-          "fxRate": "298.00",
+          "fxRate": "297.50",
           "feeSchedule": {
             "type": "tiered",
             "tiers": [
@@ -27739,7 +27779,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "98.65",
+          "fxRate": "98.47",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -28160,7 +28200,7 @@
           "countryDisplayName": "Venezuela",
           "currency": "VES",
           "currencyScale": 2,
-          "fxRate": "1065.00",
+          "fxRate": "1105.00",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -28172,7 +28212,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "27800.00"
+          "fxRate": "27700.00"
         },
         {
           "isoCountryCode": "VN",
@@ -29416,7 +29456,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "25.13",
+          "fxRate": "25.15",
           "senderCurrencyFlatFee": "5.00",
           "feeSchedule": {
             "type": "standard",
@@ -29582,7 +29622,7 @@
           "countryDisplayName": "Nepal",
           "currency": "NPR",
           "currencyScale": 2,
-          "fxRate": "39.90"
+          "fxRate": "40.00"
         },
         {
           "isoCountryCode": "NL",
@@ -30343,7 +30383,7 @@
           "countryDisplayName": "India",
           "currency": "INR",
           "currencyScale": 2,
-          "fxRate": "92.45",
+          "fxRate": "92.39",
           "senderCurrencyFlatFee": "1.99",
           "feeSchedule": {
             "type": "standard",
@@ -30778,7 +30818,7 @@
           "countryDisplayName": "Tanzania",
           "currency": "TZS",
           "currencyScale": 2,
-          "fxRate": "2761.00"
+          "fxRate": "2750.00"
         },
         {
           "isoCountryCode": "TH",
@@ -30915,7 +30955,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "25950.00"
+          "fxRate": "25900.00"
         },
         {
           "isoCountryCode": "VN",
