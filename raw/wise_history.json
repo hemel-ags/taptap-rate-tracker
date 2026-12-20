@@ -2,12 +2,6 @@
   {
     "source": "USD",
     "target": "EUR",
-    "value": 0.890869,
-    "time": 1792368000000
-  },
-  {
-    "source": "USD",
-    "target": "EUR",
     "value": 0.891782,
     "time": 1792454400000
   },
@@ -369,6 +363,12 @@
     "source": "USD",
     "target": "EUR",
     "value": 0.937471,
-    "time": 1797713102024
+    "time": 1797638400000
+  },
+  {
+    "source": "USD",
+    "target": "EUR",
+    "value": 0.937471,
+    "time": 1797735542051
   }
 ]

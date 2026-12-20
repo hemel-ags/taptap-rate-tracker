@@ -852,7 +852,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "33176.88"
+          "fxRate": "33131.10"
         },
         {
           "isoCountryCode": "VN",
@@ -6189,7 +6189,7 @@
           "countryDisplayName": "Guatemala",
           "currency": "GTQ",
           "currencyScale": 2,
-          "fxRate": "5.24"
+          "fxRate": "5.27"
         },
         {
           "isoCountryCode": "GN",
@@ -6404,7 +6404,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1020.00"
+          "fxRate": "1025.00"
         },
         {
           "isoCountryCode": "PY",
@@ -15619,7 +15619,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "138.43"
+          "fxRate": "137.08"
         },
         {
           "isoCountryCode": "LB",
@@ -22308,7 +22308,7 @@
           "countryDisplayName": "Rwanda",
           "currency": "RWF",
           "currencyScale": 0,
-          "fxRate": "145.77"
+          "fxRate": "144.66"
         },
         {
           "isoCountryCode": "RE",
@@ -30804,7 +30804,7 @@
           "countryDisplayName": "Spain",
           "currency": "EUR",
           "currencyScale": 2,
-          "fxRate": "0.929"
+          "fxRate": "0.93"
         },
         {
           "isoCountryCode": "LK",
