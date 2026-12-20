@@ -604,7 +604,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1902.00"
+          "fxRate": "1903.00"
         },
         {
           "isoCountryCode": "PY",
@@ -852,7 +852,7 @@
           "countryDisplayName": "Vietnam",
           "currency": "VND",
           "currencyScale": 0,
-          "fxRate": "33131.10"
+          "fxRate": "33129.03"
         },
         {
           "isoCountryCode": "VN",
@@ -3329,7 +3329,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "90.05",
+          "fxRate": "90.41",
           "senderCurrencyFlatFee": "1.90",
           "feeSchedule": {
             "type": "standard",
@@ -5008,7 +5008,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "6.00"
+          "fxRate": "6.02"
         },
         {
           "isoCountryCode": "TG",
@@ -5685,7 +5685,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "36.27"
+          "fxRate": "36.42"
         },
         {
           "isoCountryCode": "TG",
@@ -6404,7 +6404,7 @@
           "countryDisplayName": "Nigeria",
           "currency": "NGN",
           "currencyScale": 0,
-          "fxRate": "1025.00"
+          "fxRate": "1028.00"
         },
         {
           "isoCountryCode": "PY",
@@ -6551,7 +6551,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "23.53",
+          "fxRate": "23.63",
           "senderCurrencyFlatFee": "2.99",
           "feeSchedule": {
             "type": "standard",
@@ -9099,7 +9099,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "1.48"
+          "fxRate": "1.49"
         },
         {
           "isoCountryCode": "TG",
@@ -9921,7 +9921,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "4.86"
+          "fxRate": "4.88"
         },
         {
           "isoCountryCode": "TG",
@@ -15043,7 +15043,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "0.099"
+          "fxRate": "0.10"
         },
         {
           "isoCountryCode": "TG",
@@ -15619,7 +15619,7 @@
           "countryDisplayName": "Kenya",
           "currency": "KES",
           "currencyScale": 0,
-          "fxRate": "137.42"
+          "fxRate": "137.00"
         },
         {
           "isoCountryCode": "LB",
@@ -17433,7 +17433,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "36.27"
+          "fxRate": "36.42"
         },
         {
           "isoCountryCode": "TG",
@@ -18122,7 +18122,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "36.27"
+          "fxRate": "36.42"
         },
         {
           "isoCountryCode": "TG",
@@ -22392,7 +22392,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "3.41"
+          "fxRate": "3.42"
         },
         {
           "isoCountryCode": "TG",
@@ -23200,7 +23200,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "8.20"
+          "fxRate": "8.23"
         },
         {
           "isoCountryCode": "TG",
@@ -24862,7 +24862,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "6.81"
+          "fxRate": "6.83"
         },
         {
           "isoCountryCode": "TG",
@@ -27257,7 +27257,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "36.27"
+          "fxRate": "36.42"
         },
         {
           "isoCountryCode": "TG",
@@ -28950,7 +28950,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "3.23"
+          "fxRate": "3.25"
         },
         {
           "isoCountryCode": "TG",
@@ -29468,7 +29468,7 @@
           "countryDisplayName": "Indonesia",
           "currency": "IDR",
           "currencyScale": 0,
-          "fxRate": "4912.15"
+          "fxRate": "4996.82"
         },
         {
           "isoCountryCode": "IE",
@@ -29783,7 +29783,7 @@
           "countryDisplayName": "Thailand",
           "currency": "THB",
           "currencyScale": 2,
-          "fxRate": "9.25"
+          "fxRate": "9.29"
         },
         {
           "isoCountryCode": "TG",
